@@ -1,0 +1,74 @@
+name: 🎬 Video-Auftrag
+description: Neues Motion-Design-Video bestellen (für Grokbot, Kanäle und Menschen)
+title: "[Video] <Thema>"
+labels: ["video-auftrag"]
+body:
+  - type: input
+    id: kanal
+    attributes:
+      label: Kanal / Auftraggeber
+      description: Für welchen YouTube-/Instagram-/TikTok-Kanal ist das Video?
+      placeholder: "z. B. Börsen-Kanal DE"
+    validations:
+      required: true
+  - type: textarea
+    id: thema
+    attributes:
+      label: Thema und Kernaussage
+      description: Worum geht es? Was soll der Zuschauer am Ende verstanden haben?
+      placeholder: "z. B. Der NVIDIA-Crash im Herbst 2026 – wie ein Skandal 2,6 Billionen Dollar vernichtet hat"
+    validations:
+      required: true
+  - type: dropdown
+    id: format
+    attributes:
+      label: Format
+      options:
+        - "9:16 Hochformat (Reels/Shorts/TikTok) – 1440×2560"
+        - "16:9 Querformat (YouTube) – 2560×1440"
+        - "1:1 Quadrat – 1440×1440"
+    validations:
+      required: true
+  - type: dropdown
+    id: laenge
+    attributes:
+      label: Länge
+      options: ["30 Sekunden", "60 Sekunden", "90 Sekunden", "3 Minuten", "5 Minuten", "10 Minuten", "andere (unten angeben)"]
+    validations:
+      required: true
+  - type: dropdown
+    id: sprache
+    attributes:
+      label: Sprache
+      options: ["Deutsch", "Englisch", "andere (unten angeben)"]
+    validations:
+      required: true
+  - type: dropdown
+    id: stil
+    attributes:
+      label: Stil
+      options:
+        - "AE-Collage (Standard): kinetische Typo, Footage-Hintergründe, Torn Paper, Sticker"
+        - "Clean / minimal"
+        - "Retro / Print"
+        - "Neon / Tech"
+  - type: dropdown
+    id: stimme
+    attributes:
+      label: Stimme
+      options: ["Microsoft Neural (kostenlos)", "ElevenLabs – Daniel", "ElevenLabs – Brian", "ElevenLabs – Adam", "keine Stimme (nur Musik + Text)"]
+  - type: textarea
+    id: skript
+    attributes:
+      label: Skript, Fakten, Quellen (optional)
+      description: Fertiges Skript oder Stichpunkte, Zahlen, Links. Ohne Angaben recherchiert Claude selbst.
+  - type: textarea
+    id: hook
+    attributes:
+      label: Hook / Call-to-Action (optional)
+      placeholder: "Erste 3 Sekunden: … / Ende: Folge für mehr …"
+  - type: input
+    id: deadline
+    attributes:
+      label: Gewünscht bis (optional)
+      placeholder: "2026-12-01 18:00"

@@ -1,0 +1,22 @@
+# Motion Design – Arbeitsanweisung für Claude
+
+Dieses Repo ist die **Motion-Design-Abteilung**: Aufträge (meist von Grokbot/YouTube-Kanälen) werden hier zu fertigen Videos.
+
+## Auftrag abarbeiten
+1. **Aufträge finden:** offene Issues mit Label `video-auftrag` bzw. Dateien in `jobs/inbox/`. Status im Issue kommentieren („in Produktion“).
+2. **Recherche:** Fakten-Dossier mit Belegstufen (✔✔ zwei seriöse Quellen, ✔ eine, ~ schwach, ! widersprüchlich) nach `stories/<slug>/recherche_dossier.md`. Nichts erfinden; Unsicheres im Skript als solches formulieren.
+3. **Skript:** `src/script.mjs` im Beat-Format (siehe README). Zahlen für die Stimme ausschreiben. Pro Beat 1–3 Visuals, Wechsel alle 2–3 s.
+4. **Stimme:** `npm run story` (Microsoft Neural) oder `python3 tools/tts_elevenlabs.py <voice_id>` (ElevenLabs, Schlüssel über Network secret / ELEVENLABS_API_KEY).
+5. **Assets:** Fotos nur frei lizenziert (Wikimedia CC; Lizenz in `CREDITS.md`), Footage/Musik/SFX von Mixkit (`tools/fetch_media.sh`). Keine KI-Bilder echter Personen.
+6. **Prüfen:** Standbilder mit `node tools/stills.mjs <ordner> <frames>` ansehen, bevor voll gerendert wird. Erst eine Vorschau-Minute, dann das ganze Video.
+7. **Rendern:** `npx remotion render NvidiaCrash out/raw.mp4 --scale=1.5 --crf=14`, danach mit ffmpeg auf 1440×2560 (lanczos) + Loudness −14 LUFS.
+8. **Liefern:** MP4 in den Branch `deliveries` unter `jobs/<slug>/` (Dateien < 100 MB), Link + Sprechertext + Quellen + Titel/Beschreibungs-Vorschlag ins Issue; Auftragsdatei nach `jobs/done/`.
+
+## Stilregeln (AE-Collage)
+- Nichts steht still: 3D-Kamera, Parallaxe, maskierte Wort-Animationen, Shape-Bursts.
+- Hintergründe passend zum Gesprochenen, als durchgehende Spur mit Zoom-Dissolves (`src/plates.tsx`, RULES in `src/timeline.ts`).
+- Übergänge überlappend mit Bewegungsunschärfe (`src/trans.tsx`), Schnitte auf das gesprochene Wort.
+- Farben: NVIDIA-Grün/Rot/Schwarz/Papier je nach Thema anpassen; Schrift Archivo Black / Anton / Inter Tight.
+
+## Lizenzen
+Mixkit-Rohdateien nie ins Repo committen (nur fertige Videos). Remotion-Lizenz: frei bis 3 Mitarbeitende.
