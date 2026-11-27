@@ -1,0 +1,49 @@
+{
+  "name": "motion-design",
+  "version": "1.0.0",
+  "description": "Motion-Story-Engine: Reels/Erklärvideos im After-Effects-Stil per Code (Remotion)",
+  "repository": {},
+  "license": "UNLICENSED",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "private": true,
+  "dependencies": {
+    "@remotion/cli": "4.0.547",
+    "@remotion/fonts": "^4.0.547",
+    "@remotion/google-fonts": "^4.0.547",
+    "@remotion/media-utils": "^4.0.547",
+    "@remotion/noise": "^4.0.547",
+    "@remotion/paths": "^4.0.547",
+    "@remotion/shapes": "^4.0.547",
+    "@types/d3-geo": "^3.1.1",
+    "@types/topojson-client": "^3.1.5",
+    "d3-geo": "^3.1.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.547",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.547",
+    "@types/react": "19.3.0",
+    "@types/web": "0.0.166",
+    "eslint": "10.15.0",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "story:export": "node -e \"import('./src/script.mjs').then(m=>require('fs').writeFileSync('src/script.json',JSON.stringify(m.CHAPTERS)))\"",
+    "story:voice": "python3 tools/tts.py de-DE-ChristophNeural +4% -2Hz",
+    "story:assets": "node tools/assetlist.mjs && python3 tools/viddur.py",
+    "story": "npm run story:export && npm run story:voice && npm run story:assets",
+    "render:preview": "remotion render NvidiaCrash out/preview.mp4 --frames=0-1905 --scale=0.5",
+    "render": "remotion render NvidiaCrash out/video_raw.mp4 --scale=1.5 --crf=14",
+    "lint": "eslint src && tsc"
+  },
+  "allowScripts": {
+    "esbuild": false
+  }
+}

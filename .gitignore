@@ -1,0 +1,9 @@
+node_modules
+out
+.DS_Store
+# Mixkit-Rohdateien nicht weitergeben (Lizenz) – per tools/fetch_media.sh bzw. manuell laden
+public/vid
+public/music
+public/sfx
+*.mp4
+!public/**/README*
