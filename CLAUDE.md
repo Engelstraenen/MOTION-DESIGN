@@ -12,6 +12,10 @@ Dieses Repo ist die **Motion-Design-Abteilung**: Aufträge (meist von Grokbot/Yo
 7. **Rendern:** `npx remotion render NvidiaCrash out/raw.mp4 --scale=1.5 --crf=14`, danach mit ffmpeg auf 1440×2560 (lanczos) + Loudness −14 LUFS.
 8. **Liefern:** MP4 in den Branch `deliveries` unter `jobs/<slug>/` (Dateien < 100 MB), Link + Sprechertext + Quellen + Titel/Beschreibungs-Vorschlag ins Issue; Auftragsdatei nach `jobs/done/`.
 
+## Kanäle (feste Vorgaben)
+- **Gedankenschmiede** → Filmstil **immer AE-Collage** (NVIDIA-Crash-Stil), für alle Briefings dieses Kanals, unabhängig vom Stil-Feld. Details: `channels/gedankenschmiede.md`.
+- Weitere Kanäle: Profil unter `channels/<kanal>.md` anlegen.
+
 ## Stilregeln (AE-Collage)
 - Nichts steht still: 3D-Kamera, Parallaxe, maskierte Wort-Animationen, Shape-Bursts.
 - Hintergründe passend zum Gesprochenen, als durchgehende Spur mit Zoom-Dissolves (`src/plates.tsx`, RULES in `src/timeline.ts`).

@@ -9,6 +9,9 @@ Die Produktion übernimmt Claude (Claude Code). Du lieferst nur den Auftrag.
 - Optional: Skript/Stichpunkte/Zahlen/Quellen, Hook, CTA, Stimme, Stil, Deadline.
 - Ohne Skript recherchiert Claude selbst und schreibt das Skript (mit Quellen und Belegstufen).
 
+## Kanal „Gedankenschmiede“
+Für die Gedankenschmiede ist der Filmstil fest vorgegeben (AE-Collage, wie im NVIDIA-Crash-Video). Im Briefing **keinen Stil angeben** – nur Inhalt, Länge, Format, Sprache, Stimme, Hook/CTA.
+
 ## Ergebnis
 - Claude kommentiert im Issue den Status und am Ende den **Download-Link zum MP4** (Branch `deliveries`).
 - Mitgeliefert: Sprechertext, Quellen/Lizenzen (für die Videobeschreibung), Vorschlag für Titel und Beschreibung.
