@@ -1,0 +1,82 @@
+{
+ "Lage spitzt sich zu": [
+  {
+   "rolle": "Erzähler (Friedrich)",
+   "figur": "serie_krimi_erzaehler",
+   "naehe": 0.821
+  },
+  {
+   "rolle": "Timo / Du / Gedanke",
+   "figur": "serie_timo",
+   "naehe": 0.83
+  },
+  {
+   "rolle": "Kerstin (Beamtin, Lena, Mutter)",
+   "figur": "serie_navi",
+   "naehe": 0.838
+  },
+  {
+   "rolle": "Putzfrau / Oma / Frau Dombrowski",
+   "figur": "erzaehlerin_warm",
+   "naehe": 0.873
+  },
+  {
+   "rolle": "Moderator",
+   "figur": "nachrichten",
+   "naehe": 0.811
+  },
+  {
+   "rolle": "Minister / Chef",
+   "figur": "erzaehler_tief",
+   "naehe": 0.831
+  },
+  {
+   "rolle": "Parteimann / Polizist",
+   "figur": "serie_mystery_erzaehler",
+   "naehe": 0.807
+  },
+  {
+   "rolle": "Lieferant / Bäcker",
+   "figur": "serie_maerchen_erzaehler",
+   "naehe": 0.75
+  },
+  {
+   "rolle": "Schulleiter / Herr Krause",
+   "figur": "moderator",
+   "naehe": 0.779
+  }
+ ],
+ "Fast raus": [
+  {
+   "rolle": "Erzähler",
+   "figur": "erzaehler_tief",
+   "naehe": 0.844
+  }
+ ],
+ "Gipfelsturz": [
+  {
+   "rolle": "Erzähler",
+   "figur": "nachrichten",
+   "naehe": 0.885
+  }
+ ],
+ "Nicht aufmachen": [
+  {
+   "rolle": "Erzähler",
+   "figur": "serie_mystery_erzaehler",
+   "naehe": 0.886
+  },
+  {
+   "rolle": "Navi",
+   "figur": "serie_navi",
+   "naehe": 0.859
+  }
+ ],
+ "Falsche Anleitung": [
+  {
+   "rolle": "Sprecher",
+   "figur": "serie_radiomoderator",
+   "naehe": 0.844
+  }
+ ]
+}

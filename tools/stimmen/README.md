@@ -47,3 +47,20 @@ Bereits erzeugte Zeilen werden beim erneuten Aufruf übersprungen, ein Abbruch k
 - Hauptstimmen und Pointen: **SJinn** (beste Betonung, Credits sind vorhanden).
 - Viel Text / Nebenrollen / wenn Credits knapp werden: **Chatterbox** mit derselben Figur aus der Bibliothek (gleicher Klang, kostenlos).
 - Schnelle Entwürfe zum Timing: **edge**.
+
+## Neue Besetzung der laufenden Serien (`besetzungen.json`)
+Die bisherigen ElevenLabs-Stimmen wurden **nicht geklont**. Stattdessen wurden sie vermessen (Tonhöhe, Tempo, Klangfarbe per Stimmerkennung).
+Danach wurden eigene Stimmen nach Beschreibung entworfen und die ähnlichste ausgewählt.
+Skala „Nähe“: ab etwa 0,95 dieselbe Stimme, 0,85–0,90 sehr ähnlicher Typ, unter 0,70 klar anders.
+In `besetzungen.json` steht je Serie und Rolle die Figur aus `referenzen/` samt Messwert.
+Für Nebenrollen ohne eigene Zeile gilt: passende Figur aus der Bibliothek nehmen.
+
+| Serie | Rolle → Figur (Nähe) |
+|---|---|
+| Lage spitzt sich zu | Erzähler → serie_krimi_erzaehler (0,82) · Timo → serie_timo (0,83) · Kerstin → serie_navi (0,84) · Putzfrau/Oma → erzaehlerin_warm (0,87) · Moderator → nachrichten (0,81) · Minister → erzaehler_tief (0,83) · Parteimann → serie_mystery_erzaehler (0,81) · Lieferant → serie_maerchen_erzaehler (0,75) · Schulleiter → moderator (0,78) |
+| Fast raus | Erzähler → erzaehler_tief (0,84) |
+| Gipfelsturz | Erzähler → nachrichten (0,89) |
+| Nicht aufmachen | Erzähler → serie_mystery_erzaehler (0,89) · Navi → serie_navi (0,86) |
+| Falsche Anleitung | Sprecher → serie_radiomoderator (0,84) |
+
+Innerhalb einer Serie hat jede Rolle eine eigene Figur. Über Serien hinweg dürfen sich Figuren wiederholen.

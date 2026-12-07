@@ -124,5 +124,68 @@
   "gratis_klon": "cb:kind:0.5",
   "sofort_gratis": "edge:de-CH-LeniNeural",
   "sjinn_url": "https://edit.comfyonline.app/result/b60f9858-5454-45e0-a153-991a759d77e2.mp3"
+ },
+ "serie_timo": {
+  "beschreibung": "junger Mann, Ich-Erzähler, locker, leicht ironisch",
+  "referenz": "referenzen/serie_timo.mp3",
+  "referenz_url": "https://raw.githubusercontent.com/Engelstraenen/motion-design/claude/optimistic-cray-85njtm/tools/stimmen/referenzen/serie_timo.mp3",
+  "sjinn_prompt": "Deutsch, junger Mann, Ich-Erzähler, locker, leicht ironisch",
+  "gratis_klon": "cb:serie_timo:0.5",
+  "sofort_gratis": "edge:de-DE-KillianNeural:+6%",
+  "sjinn_url": "https://raw.githubusercontent.com/Engelstraenen/motion-design/claude/optimistic-cray-85njtm/tools/stimmen/referenzen/serie_timo.mp3"
+ },
+ "serie_kerstin": {
+  "beschreibung": "Frau um 40, sachlich-freundlich, Amtston",
+  "referenz": "referenzen/serie_kerstin.mp3",
+  "referenz_url": "https://raw.githubusercontent.com/Engelstraenen/motion-design/claude/optimistic-cray-85njtm/tools/stimmen/referenzen/serie_kerstin.mp3",
+  "sjinn_prompt": "Deutsch, Frau um 40, sachlich-freundlich, Amtston",
+  "gratis_klon": "cb:serie_kerstin:0.5",
+  "sofort_gratis": "edge:de-DE-KatjaNeural",
+  "sjinn_url": "https://raw.githubusercontent.com/Engelstraenen/motion-design/claude/optimistic-cray-85njtm/tools/stimmen/referenzen/serie_kerstin.mp3"
+ },
+ "serie_krimi_erzaehler": {
+  "beschreibung": "tiefer, ruhiger Erzähler mit trockenem Humor",
+  "referenz": "referenzen/serie_krimi_erzaehler.mp3",
+  "referenz_url": "https://raw.githubusercontent.com/Engelstraenen/motion-design/claude/optimistic-cray-85njtm/tools/stimmen/referenzen/serie_krimi_erzaehler.mp3",
+  "sjinn_prompt": "Deutsch, tiefer, ruhiger Erzähler mit trockenem Humor",
+  "gratis_klon": "cb:serie_krimi_erzaehler:0.5",
+  "sofort_gratis": "edge:de-DE-ConradNeural:+0%:-4Hz",
+  "sjinn_url": "https://raw.githubusercontent.com/Engelstraenen/motion-design/claude/optimistic-cray-85njtm/tools/stimmen/referenzen/serie_krimi_erzaehler.mp3"
+ },
+ "serie_mystery_erzaehler": {
+  "beschreibung": "dunkler, langsamer Mystery-Erzähler, leise Spannung",
+  "referenz": "referenzen/serie_mystery_erzaehler.mp3",
+  "referenz_url": "https://raw.githubusercontent.com/Engelstraenen/motion-design/claude/optimistic-cray-85njtm/tools/stimmen/referenzen/serie_mystery_erzaehler.mp3",
+  "sjinn_prompt": "Deutsch, dunkler, langsamer Mystery-Erzähler, leise Spannung",
+  "gratis_klon": "cb:serie_mystery_erzaehler:0.5",
+  "sofort_gratis": "edge:de-DE-ConradNeural:-6%:-6Hz",
+  "sjinn_url": "https://raw.githubusercontent.com/Engelstraenen/motion-design/claude/optimistic-cray-85njtm/tools/stimmen/referenzen/serie_mystery_erzaehler.mp3"
+ },
+ "serie_navi": {
+  "beschreibung": "Frauenstimme wie ein Navi, klar, gleichmäßig, kühl",
+  "referenz": "referenzen/serie_navi.mp3",
+  "referenz_url": "https://raw.githubusercontent.com/Engelstraenen/motion-design/claude/optimistic-cray-85njtm/tools/stimmen/referenzen/serie_navi.mp3",
+  "sjinn_prompt": "Deutsch, Frauenstimme wie ein Navi, klar, gleichmäßig, kühl",
+  "gratis_klon": "cb:serie_navi:0.5",
+  "sofort_gratis": "edge:de-DE-AmalaNeural",
+  "sjinn_url": "https://raw.githubusercontent.com/Engelstraenen/motion-design/claude/optimistic-cray-85njtm/tools/stimmen/referenzen/serie_navi.mp3"
+ },
+ "serie_maerchen_erzaehler": {
+  "beschreibung": "warmer älterer Märchen-Erzähler, gemütlich",
+  "referenz": "referenzen/serie_maerchen_erzaehler.mp3",
+  "referenz_url": "https://raw.githubusercontent.com/Engelstraenen/motion-design/claude/optimistic-cray-85njtm/tools/stimmen/referenzen/serie_maerchen_erzaehler.mp3",
+  "sjinn_prompt": "Deutsch, warmer älterer Märchen-Erzähler, gemütlich",
+  "gratis_klon": "cb:serie_maerchen_erzaehler:0.5",
+  "sofort_gratis": "edge:de-AT-JonasNeural",
+  "sjinn_url": "https://raw.githubusercontent.com/Engelstraenen/motion-design/claude/optimistic-cray-85njtm/tools/stimmen/referenzen/serie_maerchen_erzaehler.mp3"
+ },
+ "serie_radiomoderator": {
+  "beschreibung": "Radiomoderator, munter, schnell, gut gelaunt",
+  "referenz": "referenzen/serie_radiomoderator.mp3",
+  "referenz_url": "https://raw.githubusercontent.com/Engelstraenen/motion-design/claude/optimistic-cray-85njtm/tools/stimmen/referenzen/serie_radiomoderator.mp3",
+  "sjinn_prompt": "Deutsch, Radiomoderator, munter, schnell, gut gelaunt",
+  "gratis_klon": "cb:serie_radiomoderator:0.5",
+  "sofort_gratis": "edge:de-DE-FlorianMultilingualNeural:+8%",
+  "sjinn_url": "https://raw.githubusercontent.com/Engelstraenen/motion-design/claude/optimistic-cray-85njtm/tools/stimmen/referenzen/serie_radiomoderator.mp3"
  }
 }

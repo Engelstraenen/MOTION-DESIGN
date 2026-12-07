@@ -41,18 +41,24 @@ def edge(text, out_mp3, voice, rate="+0%", pitch="+0Hz"):
     asyncio.run(run())
 
 
-ZAHLWORT = set("null eins ein eine zwei drei vier fünf sechs sieben acht neun zehn elf zwölf zwanzig dreißig vierzig fünfzig sechzig siebzig achtzig neunzig hundert tausend million millionen milliarde milliarden billion billionen komma prozent und".split())
+def _zahl(w):
+    """'212' -> 'zweihundertzwölf', damit Whisper-Ziffern mit dem Skripttext vergleichbar sind."""
+    try:
+        from num2words import num2words
+        return num2words(int(w), lang="de").replace(" ", "").lower() if w.isdigit() else w
+    except Exception:
+        return w
+
 
 def _check(text, wav, sr):
-    """Wie genau entspricht die Aufnahme dem Text? 1.0 = Wort für Wort. Zahlen werden ignoriert (7 vs. sieben)."""
+    """Wie genau entspricht die Aufnahme dem Text? 1.0 = Wort für Wort, Zahlen werden mitgeprüft."""
     import difflib, tempfile, torchaudio
     from common import norm
     with tempfile.NamedTemporaryFile(suffix=".wav") as t:
         torchaudio.save(t.name, wav, sr)
-        heard = [norm(x["w"]) for x in whisper_words(t.name)]
-    want = [norm(x) for x in text.split()]
-    heard = [x for x in heard if x and not x.isdigit() and x not in ZAHLWORT]
-    want = [x for x in want if x and not x.isdigit() and x not in ZAHLWORT]
+        heard = [_zahl(norm(x["w"])) for x in whisper_words(t.name)]
+    want = [_zahl(norm(x)) for x in text.split()]
+    heard, want = [x for x in heard if x], [x for x in want if x]
     return difflib.SequenceMatcher(None, want, heard).ratio() if want else 1.0
 
 
@@ -70,11 +76,22 @@ def chatterbox(text, out_mp3, ref, exaggeration=0.5):
     # satzweise erzeugen: stabiler, keine Abbrüche bei langen Texten.
     # Qualitätskontrolle: jeder Satz wird per Whisper nachgehört; erfundene/fehlende Wörter -> neu erzeugen.
     parts = [s for s in re.split(r"(?<=[.?!…])\s+", text.strip()) if s]
+    merged = []                      # sehr kurze Sätze an den nächsten hängen (stabiler + prüfbar)
+    for s in parts:
+        if merged and len(merged[-1].split()) < 4:
+            merged[-1] += " " + s
+        else:
+            merged.append(s)
+    if len(merged) > 1 and len(merged[-1].split()) < 4:
+        last = merged.pop()          # erst entfernen, dann anhängen (a[-2] += a.pop() trifft das falsche Element)
+        merged[-1] += " " + last
+    parts = merged
     chunks = []
     for s in parts:
         best, best_q = None, -1
         for attempt in range(4):
-            w = _cb.generate(s, language_id="de", audio_prompt_path=ref, exaggeration=float(exaggeration), cfg_weight=0.5)
+            # .clone(): Chatterbox überschreibt sonst den Puffer des vorigen Satzes beim nächsten Aufruf
+            w = _cb.generate(s, language_id="de", audio_prompt_path=ref, exaggeration=float(exaggeration), cfg_weight=0.5).detach().cpu().clone()
             q = _check(s, w, _cb.sr)
             if q > best_q:
                 best, best_q = w, q
