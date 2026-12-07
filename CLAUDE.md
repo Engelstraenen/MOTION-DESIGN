@@ -6,7 +6,7 @@ Dieses Repo ist die **Motion-Design-Abteilung**: Aufträge (meist von Grokbot/Yo
 1. **Aufträge finden:** offene Issues mit Label `video-auftrag` bzw. Dateien in `jobs/inbox/`. Status im Issue kommentieren („in Produktion“).
 2. **Recherche:** Fakten-Dossier mit Belegstufen (✔✔ zwei seriöse Quellen, ✔ eine, ~ schwach, ! widersprüchlich) nach `stories/<slug>/recherche_dossier.md`. Nichts erfinden; Unsicheres im Skript als solches formulieren.
 3. **Skript:** `src/script.mjs` im Beat-Format (siehe README). Zahlen für die Stimme ausschreiben. Pro Beat 1–3 Visuals, Wechsel alle 2–3 s.
-4. **Stimme:** `npm run story` (Microsoft Neural) oder `python3 tools/tts_elevenlabs.py <voice_id>` (ElevenLabs, Schlüssel über Network secret / ELEVENLABS_API_KEY).
+4. **Stimme:** ElevenLabs-Guthaben ist leer (Stand 07.12.2026) → `tools/stimmen/README.md`: Hauptweg SJinn `seed-audio-1-0` mit Figuren aus `tools/stimmen/bibliothek.json` + `python3 tools/stimmen/align_vo.py`; gratis per `python3 tools/stimmen/stimme.py` (Chatterbox-Klon oder Microsoft Neural). `tools/tts_elevenlabs.py` nur, falls wieder Guthaben da ist.
 5. **Assets:** Fotos nur frei lizenziert (Wikimedia CC; Lizenz in `CREDITS.md`), Footage/Musik/SFX von Mixkit (`tools/fetch_media.sh`). Keine KI-Bilder echter Personen.
 6. **Prüfen:** Standbilder mit `node tools/stills.mjs <ordner> <frames>` ansehen, bevor voll gerendert wird. Erst eine Vorschau-Minute, dann das ganze Video.
 7. **Rendern:** `npx remotion render NvidiaCrash out/raw.mp4 --scale=1.5 --crf=14`, danach mit ffmpeg auf 1440×2560 (lanczos) + Loudness −14 LUFS.

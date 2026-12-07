@@ -1,0 +1,128 @@
+{
+ "erzaehler_tief": {
+  "beschreibung": "Deutscher Erzähler, männlich, ca. 50 Jahre, tiefe sonore Dokumentarfilm-Stimme, ruhig, trocken-ironisch",
+  "referenz": "referenzen/erzaehler_tief.mp3",
+  "referenz_url": "https://raw.githubusercontent.com/Engelstraenen/motion-design/claude/optimistic-cray-85njtm/tools/stimmen/referenzen/erzaehler_tief.mp3",
+  "sjinn_prompt": "Deutscher Erzähler, männlich, ca. 50 Jahre, tiefe sonore Dokumentarfilm-Stimme, ruhig, trocken-ironisch",
+  "gratis_klon": "cb:erzaehler_tief:0.5",
+  "sofort_gratis": "edge:de-DE-ConradNeural",
+  "sjinn_url": "https://edit.comfyonline.app/result/49017091-0453-4b04-b382-b96168d7866f.mp3"
+ },
+ "erzaehlerin_warm": {
+  "beschreibung": "Deutsche Erzählerin, weiblich, ca. 40 Jahre, warme klare Stimme, freundlich und souverän wie eine Hörbuchsprecherin",
+  "referenz": "referenzen/erzaehlerin_warm.mp3",
+  "referenz_url": "https://raw.githubusercontent.com/Engelstraenen/motion-design/claude/optimistic-cray-85njtm/tools/stimmen/referenzen/erzaehlerin_warm.mp3",
+  "sjinn_prompt": "Deutsche Erzählerin, weiblich, ca. 40 Jahre, warme klare Stimme, freundlich und souverän wie eine Hörbuchsprecherin",
+  "gratis_klon": "cb:erzaehlerin_warm:0.5",
+  "sofort_gratis": "edge:de-DE-SeraphinaMultilingualNeural",
+  "sjinn_url": "https://edit.comfyonline.app/result/9d00f9e2-3304-4c1e-a3c1-5adca987f3c5.mp3"
+ },
+ "junger_mann": {
+  "beschreibung": "Junger deutscher Mann, Mitte zwanzig, locker, leicht genervt, natürlicher Alltagston, schnelles Sprechtempo",
+  "referenz": "referenzen/junger_mann.mp3",
+  "referenz_url": "https://raw.githubusercontent.com/Engelstraenen/motion-design/claude/optimistic-cray-85njtm/tools/stimmen/referenzen/junger_mann.mp3",
+  "sjinn_prompt": "Junger deutscher Mann, Mitte zwanzig, locker, leicht genervt, natürlicher Alltagston, schnelles Sprechtempo",
+  "gratis_klon": "cb:junger_mann:0.5",
+  "sofort_gratis": "edge:de-DE-KillianNeural",
+  "sjinn_url": "https://edit.comfyonline.app/result/dbb2f465-688b-4aa0-b330-dbffcffea31c.mp3"
+ },
+ "junge_frau": {
+  "beschreibung": "Junge deutsche Frau, Anfang zwanzig, energiegeladen, schlagfertig, ein bisschen sarkastisch",
+  "referenz": "referenzen/junge_frau.mp3",
+  "referenz_url": "https://raw.githubusercontent.com/Engelstraenen/motion-design/claude/optimistic-cray-85njtm/tools/stimmen/referenzen/junge_frau.mp3",
+  "sjinn_prompt": "Junge deutsche Frau, Anfang zwanzig, energiegeladen, schlagfertig, ein bisschen sarkastisch",
+  "gratis_klon": "cb:junge_frau:0.5",
+  "sofort_gratis": "edge:de-DE-AmalaNeural",
+  "sjinn_url": "https://edit.comfyonline.app/result/146e43ba-af86-42be-9e4b-52f2d5b9e1aa.mp3"
+ },
+ "beamtin": {
+  "beschreibung": "Deutsche Beamtin, weiblich, ca. 55 Jahre, streng, monoton, bürokratisch, leicht gelangweilt",
+  "referenz": "referenzen/beamtin.mp3",
+  "referenz_url": "https://raw.githubusercontent.com/Engelstraenen/motion-design/claude/optimistic-cray-85njtm/tools/stimmen/referenzen/beamtin.mp3",
+  "sjinn_prompt": "Deutsche Beamtin, weiblich, ca. 55 Jahre, streng, monoton, bürokratisch, leicht gelangweilt",
+  "gratis_klon": "cb:beamtin:0.5",
+  "sofort_gratis": "edge:de-DE-KatjaNeural",
+  "sjinn_url": "https://edit.comfyonline.app/result/1e3917f0-b3a3-4770-9bd8-7eb44612661b.mp3"
+ },
+ "putzfrau": {
+  "beschreibung": "Deutsche Putzfrau, weiblich, ca. 60 Jahre, herzlich, direkt, leicht ruhrpottiger Tonfall, bodenständig",
+  "referenz": "referenzen/putzfrau.mp3",
+  "referenz_url": "https://raw.githubusercontent.com/Engelstraenen/motion-design/claude/optimistic-cray-85njtm/tools/stimmen/referenzen/putzfrau.mp3",
+  "sjinn_prompt": "Deutsche Putzfrau, weiblich, ca. 60 Jahre, herzlich, direkt, leicht ruhrpottiger Tonfall, bodenständig",
+  "gratis_klon": "cb:putzfrau:0.5",
+  "sofort_gratis": "edge:de-AT-IngridNeural",
+  "sjinn_url": "https://edit.comfyonline.app/result/2508ffdf-8793-4b84-a784-a28053627011.mp3"
+ },
+ "moderator": {
+  "beschreibung": "Deutscher TV-Moderator, männlich, ca. 45 Jahre, glatt, übertrieben gut gelaunt, Showstimme",
+  "referenz": "referenzen/moderator.mp3",
+  "referenz_url": "https://raw.githubusercontent.com/Engelstraenen/motion-design/claude/optimistic-cray-85njtm/tools/stimmen/referenzen/moderator.mp3",
+  "sjinn_prompt": "Deutscher TV-Moderator, männlich, ca. 45 Jahre, glatt, übertrieben gut gelaunt, Showstimme",
+  "gratis_klon": "cb:moderator:0.5",
+  "sofort_gratis": "edge:de-DE-FlorianMultilingualNeural",
+  "sjinn_url": "https://edit.comfyonline.app/result/acf65f4e-0957-42dc-b4ba-59c2c6862dab.mp3"
+ },
+ "minister": {
+  "beschreibung": "Deutscher Politiker, männlich, ca. 60 Jahre, staatstragend, ausweichend, langsam und bedeutungsschwer",
+  "referenz": "referenzen/minister.mp3",
+  "referenz_url": "https://raw.githubusercontent.com/Engelstraenen/motion-design/claude/optimistic-cray-85njtm/tools/stimmen/referenzen/minister.mp3",
+  "sjinn_prompt": "Deutscher Politiker, männlich, ca. 60 Jahre, staatstragend, ausweichend, langsam und bedeutungsschwer",
+  "gratis_klon": "cb:minister:0.5",
+  "sofort_gratis": "edge:de-DE-ChristophNeural",
+  "sjinn_url": "https://edit.comfyonline.app/result/86a9b3e4-cb05-4792-8940-b5ed68f3c57e.mp3"
+ },
+ "lobbyist": {
+  "beschreibung": "Deutscher Lobbyist, männlich, ca. 40 Jahre, aalglatt, leise, überfreundlich, verschwörerisch",
+  "referenz": "referenzen/lobbyist.mp3",
+  "referenz_url": "https://raw.githubusercontent.com/Engelstraenen/motion-design/claude/optimistic-cray-85njtm/tools/stimmen/referenzen/lobbyist.mp3",
+  "sjinn_prompt": "Deutscher Lobbyist, männlich, ca. 40 Jahre, aalglatt, leise, überfreundlich, verschwörerisch",
+  "gratis_klon": "cb:lobbyist:0.5",
+  "sofort_gratis": "edge:de-CH-JanNeural",
+  "sjinn_url": "https://edit.comfyonline.app/result/c52fcdf0-9c22-4f50-902d-cca164035ad9.mp3"
+ },
+ "opa": {
+  "beschreibung": "Älterer deutscher Mann, ca. 75 Jahre, brummig, langsam, nuschelnd, grantig aber liebenswert",
+  "referenz": "referenzen/opa.mp3",
+  "referenz_url": "https://raw.githubusercontent.com/Engelstraenen/motion-design/claude/optimistic-cray-85njtm/tools/stimmen/referenzen/opa.mp3",
+  "sjinn_prompt": "Älterer deutscher Mann, ca. 75 Jahre, brummig, langsam, nuschelnd, grantig aber liebenswert",
+  "gratis_klon": "cb:opa:0.5",
+  "sofort_gratis": "edge:de-AT-JonasNeural",
+  "sjinn_url": "https://edit.comfyonline.app/result/835c1384-944e-426e-b64a-59cd71f38bb6.mp3"
+ },
+ "nachrichten": {
+  "beschreibung": "Deutscher Nachrichtensprecher, männlich, ca. 50 Jahre, neutral, sachlich, perfekte Aussprache, Tagesschau-Stil",
+  "referenz": "referenzen/nachrichten.mp3",
+  "referenz_url": "https://raw.githubusercontent.com/Engelstraenen/motion-design/claude/optimistic-cray-85njtm/tools/stimmen/referenzen/nachrichten.mp3",
+  "sjinn_prompt": "Deutscher Nachrichtensprecher, männlich, ca. 50 Jahre, neutral, sachlich, perfekte Aussprache, Tagesschau-Stil",
+  "gratis_klon": "cb:nachrichten:0.5",
+  "sofort_gratis": "edge:de-DE-ConradNeural",
+  "sjinn_url": "https://edit.comfyonline.app/result/f298c35b-8a63-436c-a44a-8cae9a529fd1.mp3"
+ },
+ "chefin": {
+  "beschreibung": "Deutsche Managerin, weiblich, ca. 45 Jahre, energisch, schnell, Business-Ton, ungeduldig",
+  "referenz": "referenzen/chefin.mp3",
+  "referenz_url": "https://raw.githubusercontent.com/Engelstraenen/motion-design/claude/optimistic-cray-85njtm/tools/stimmen/referenzen/chefin.mp3",
+  "sjinn_prompt": "Deutsche Managerin, weiblich, ca. 45 Jahre, energisch, schnell, Business-Ton, ungeduldig",
+  "gratis_klon": "cb:chefin:0.5",
+  "sofort_gratis": "edge:de-DE-TanjaNeural",
+  "sjinn_url": "https://edit.comfyonline.app/result/0861d72c-5d99-4ddf-99e5-a081d37333e3.mp3"
+ },
+ "handwerker": {
+  "beschreibung": "Deutscher Handwerker, männlich, ca. 50 Jahre, rau, gemütlich, saarländisch-pfälzischer Einschlag, zieht Luft durch die Zähne",
+  "referenz": "referenzen/handwerker.mp3",
+  "referenz_url": "https://raw.githubusercontent.com/Engelstraenen/motion-design/claude/optimistic-cray-85njtm/tools/stimmen/referenzen/handwerker.mp3",
+  "sjinn_prompt": "Deutscher Handwerker, männlich, ca. 50 Jahre, rau, gemütlich, saarländisch-pfälzischer Einschlag, zieht Luft durch die Zähne",
+  "gratis_klon": "cb:handwerker:0.5",
+  "sofort_gratis": "edge:de-AT-JonasNeural",
+  "sjinn_url": "https://edit.comfyonline.app/result/4e1c14a9-57db-4c54-b735-433882d16a05.mp3"
+ },
+ "kind": {
+  "beschreibung": "Deutsches Kind, ca. 9 Jahre, neugierig, aufgeweckt, frech, hohe Stimme",
+  "referenz": "referenzen/kind.mp3",
+  "referenz_url": "https://raw.githubusercontent.com/Engelstraenen/motion-design/claude/optimistic-cray-85njtm/tools/stimmen/referenzen/kind.mp3",
+  "sjinn_prompt": "Deutsches Kind, ca. 9 Jahre, neugierig, aufgeweckt, frech, hohe Stimme",
+  "gratis_klon": "cb:kind:0.5",
+  "sofort_gratis": "edge:de-CH-LeniNeural",
+  "sjinn_url": "https://edit.comfyonline.app/result/b60f9858-5454-45e0-a153-991a759d77e2.mp3"
+ }
+}

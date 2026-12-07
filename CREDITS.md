@@ -24,3 +24,7 @@ Freisteller wurden aus den Fotos erzeugt (Hintergrund entfernt, teils schwarz-we
 
 ## Stimme
 - Microsoft Neural TTS (de-DE)
+
+## Stimmen (tools/stimmen/referenzen)
+- `thorsten_*.mp3`: Ausschnitte aus „Thorsten-Voice“ von Thorsten Müller (Hugging Face Thorsten-Voice/TV-44kHz-Full), Lizenz CC0.
+- Übrige Figuren: mit SJinn „seed-audio-1-0“ selbst erzeugt (07.12.2026).
