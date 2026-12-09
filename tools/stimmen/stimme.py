@@ -3,6 +3,10 @@
 Motoren (STIMME):
   edge:<Stimme>[:<Tempo>[:<Tonhöhe>]]   Microsoft-Neural, z. B. edge:de-DE-ConradNeural:+4%:-2Hz
   cb:<Referenz>[:<Ausdruck>]            Chatterbox-Stimmklon aus 10–20 s Referenz (WAV/MP3), Ausdruck 0.3–1.0
+  qw:<Referenz>[:<Größe>]               Qwen3-TTS-Stimmklon (Alibaba, Apache 2.0, gratis), Größe 1.7B (Standard) oder 0.6B
+  el:<Voice-ID>[:<Modell>]              ElevenLabs (bezahlt, monatliche Credits)
+  <A>|<B>                               erst A, bei leerem Guthaben/Fehler automatisch B,
+                                        z. B. "el:onwK4e9ZLuTAKqWW03F9|qw:erzaehler_tief"  (Monats-Regel: erst ElevenLabs, dann Qwen)
                                         Referenz als Name aus tools/stimmen/referenzen/ oder als Pfad.
 
 Modus Kapitel (Erklärvideos, src/script.json -> public/vo/*.mp3 + src/data/timing.json):
@@ -52,10 +56,10 @@ def _zahl(w):
 
 def _check(text, wav, sr):
     """Wie genau entspricht die Aufnahme dem Text? 1.0 = Wort für Wort, Zahlen werden mitgeprüft."""
-    import difflib, tempfile, torchaudio
+    import difflib, tempfile, soundfile
     from common import norm
     with tempfile.NamedTemporaryFile(suffix=".wav") as t:
-        torchaudio.save(t.name, wav, sr)
+        soundfile.write(t.name, wav.squeeze(0).numpy(), sr)
         heard = [_zahl(norm(x["w"])) for x in whisper_words(t.name)]
     want = [_zahl(norm(x)) for x in text.split()]
     heard, want = [x for x in heard if x], [x for x in want if x]
@@ -105,12 +109,118 @@ def chatterbox(text, out_mp3, ref, exaggeration=0.5):
     os.remove(tmp)
 
 
+def _ref_path(ref):
+    if not os.path.exists(ref):
+        cand = [os.path.join(HERE, "referenzen", ref + e) for e in ("", ".wav", ".mp3")]
+        ref = next((c for c in cand if os.path.exists(c)), ref)
+    return ref
+
+
+def _ref_text(ref):
+    """Wortlaut der Referenz (für den vollen Qwen-Klon). Einmal per Whisper, dann neben der Datei gespeichert."""
+    txt = os.path.splitext(ref)[0] + ".txt"
+    if not os.path.exists(txt) or not open(txt).read().strip():
+        words = " ".join(x["w"].strip() for x in whisper_words(ref)).strip()
+        if not words:
+            sys.exit(f"Referenz ohne erkennbaren Text: {ref}")
+        open(txt, "w").write(words)
+    return open(txt).read().strip()
+
+
+def _saetze(text):
+    parts = [s for s in re.split(r"(?<=[.?!…])\s+", text.strip()) if s]
+    merged = []
+    for s in parts:
+        if merged and len(merged[-1].split()) < 4:
+            merged[-1] += " " + s
+        else:
+            merged.append(s)
+    if len(merged) > 1 and len(merged[-1].split()) < 4:
+        last = merged.pop()
+        merged[-1] += " " + last
+    return merged
+
+
+_qw, _qw_prompt = {}, {}
+def qwen(text, out_mp3, ref, size="1.7B"):
+    """Qwen3-TTS Base: Stimmklon aus der Bibliotheks-Referenz, satzweise mit Whisper-Kontrolle."""
+    import torch
+    from qwen_tts import Qwen3TTSModel
+    torch.set_num_threads(os.cpu_count() or 4)
+    if size not in _qw:
+        dev = "cuda" if torch.cuda.is_available() else "cpu"
+        _qw[size] = Qwen3TTSModel.from_pretrained(f"Qwen/Qwen3-TTS-12Hz-{size}-Base", device_map=dev,
+                                                  dtype=torch.bfloat16 if dev == "cuda" else torch.float32)
+    m, ref = _qw[size], _ref_path(ref)
+    key = (size, ref)
+    if key not in _qw_prompt:
+        _qw_prompt[key] = m.create_voice_clone_prompt(ref_audio=ref, ref_text=_ref_text(ref))
+    chunks, sr = [], 24000
+    for s in _saetze(text):
+        best, best_q = None, -1
+        for attempt in range(4):
+            wavs, sr = m.generate_voice_clone(text=s, language="German", voice_clone_prompt=_qw_prompt[key])
+            w = torch.tensor(wavs[0], dtype=torch.float32).unsqueeze(0)
+            q = _check(s, w, sr)
+            if q > best_q:
+                best, best_q = w, q
+            if q >= 0.9:
+                break
+            print(f"  QC {q:.2f} -> neu: {s[:50]}", flush=True)
+        chunks += [best, torch.zeros(1, int(sr * 0.22))]
+    import soundfile
+    tmp = out_mp3 + ".wav"
+    soundfile.write(tmp, torch.cat(chunks, 1).squeeze(0).numpy(), sr)
+    to_mp3(tmp, out_mp3)
+    os.remove(tmp)
+
+
+class Leer(Exception):
+    """ElevenLabs: Guthaben aufgebraucht / kein Zugang -> nächster Motor."""
+
+
+_el_leer = False
+def elevenlabs(text, out_mp3, voice, model="eleven_multilingual_v2"):
+    global _el_leer
+    import urllib.request, urllib.error
+    if _el_leer:
+        raise Leer("schon leer")
+    body = {"text": text, "model_id": model,
+            "voice_settings": {"stability": 0.42, "similarity_boost": 0.8, "style": 0.4, "use_speaker_boost": True}}
+    headers = {"Content-Type": "application/json"}
+    if os.environ.get("ELEVENLABS_API_KEY"):
+        headers["xi-api-key"] = os.environ["ELEVENLABS_API_KEY"]
+    url = f"https://api.elevenlabs.io/v1/text-to-speech/{voice}?output_format=mp3_44100_192"
+    try:
+        req = urllib.request.Request(url, data=json.dumps(body).encode(), headers=headers)
+        data = urllib.request.urlopen(req, timeout=300).read()
+    except urllib.error.HTTPError as e:
+        msg = e.read().decode(errors="ignore")
+        if e.code in (401, 402, 403, 429) or "quota" in msg:
+            _el_leer = True            # einmal leer -> für den Rest des Laufs direkt den Ersatz nehmen
+            print(f"  ElevenLabs nicht verfügbar ({e.code}): {msg[:160]}", flush=True)
+            raise Leer(msg)
+        raise
+    open(out_mp3, "wb").write(data)
+
+
 def speak(text, out_mp3, spec):
+    if "|" in spec:
+        first, rest = spec.split("|", 1)
+        try:
+            return speak(text, out_mp3, first)
+        except Leer:
+            print(f"  -> Ersatzstimme {rest}", flush=True)
+            return speak(text, out_mp3, rest)
     kind, *args = spec.split(":")
     if kind == "edge":
         edge(text, out_mp3, *args)
     elif kind == "cb":
         chatterbox(text, out_mp3, *args)
+    elif kind == "qw":
+        qwen(text, out_mp3, *args)
+    elif kind == "el":
+        elevenlabs(text, out_mp3, *args)
     else:
         sys.exit(f"Unbekannter Motor: {spec}")
 

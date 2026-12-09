@@ -1,4 +1,30 @@
-# Stimmen ohne ElevenLabs
+# Stimmen
+
+## Monats-Regel (fest, Stand 09.12.2026)
+1. **Zuerst ElevenLabs**: Jahresabo, jeden Monat werden 600.000 Credits neu gutgeschrieben. Die werden jeden Monat komplett verbraucht.
+2. **Danach Qwen3-TTS**: gratis, Open Source (Alibaba, Apache 2.0). Stimmklon aus unseren eigenen Figuren in `referenzen/`.
+
+Das Datum der Erneuerung muss niemand kennen (der API-Schlüssel darf das Konto nicht auslesen). Die Besetzung wird so geschrieben, dass das Werkzeug selbst umschaltet:
+```
+{"ERZAEHLER": "el:<ElevenLabs-Voice-ID>|qw:erzaehler_tief"}
+```
+Solange Guthaben da ist, spricht ElevenLabs. Bei `quota_exceeded` geht es für den Rest des Laufs automatisch mit Qwen weiter, mit derselben Figur aus der Bibliothek.
+
+### Qwen3-TTS (`qw:<figur>[:1.7B|0.6B]`)
+- Modelle: `Qwen/Qwen3-TTS-12Hz-1.7B-Base` (Standard, beste Qualität), `Qwen/Qwen3-TTS-12Hz-0.6B-Base` (schneller). Sie werden beim ersten Aufruf von Hugging Face geladen.
+- Voller Klon: Referenz-MP3 plus ihr Wortlaut. Der Wortlaut wird einmal per Whisper erkannt und als `referenzen/<figur>.txt` gespeichert.
+- Jeder Satz wird per Whisper nachgehört. Bei erfundenen oder fehlenden Wörtern wird der Satz neu erzeugt (wie bei Chatterbox).
+- Tempo ohne Grafikkarte (4 Kerne): etwa 6× Echtzeit, eine 10-Minuten-Folge braucht also rund 60 Minuten.
+- Nur eigene Figuren klonen (siehe „Nicht klonen“ unten).
+
+```
+python3 tools/stimmen/stimme.py kapitel "el:onwK4e9ZLuTAKqWW03F9|qw:erzaehler_tief"
+python3 tools/stimmen/stimme.py rollen zeilen.json besetzung.json vo_out/
+```
+
+---
+
+# Stimmen ohne ElevenLabs (frühere Wege)
 
 Stand 07.12.2026: Das ElevenLabs-Guthaben ist aufgebraucht. Dieser Ordner ersetzt es mit drei Wegen.
 Getestet mit demselben Text, jeweils nachgehört per Whisper und per Stimmvergleich.
