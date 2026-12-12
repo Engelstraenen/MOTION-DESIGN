@@ -1,0 +1,7 @@
+# große/abgeleitete Dateien nicht ins Repo
+voice/raw/
+voice/*.wav
+film/assets/*.wav
+film/.hyperframes/
+film/renders/
+__pycache__/
