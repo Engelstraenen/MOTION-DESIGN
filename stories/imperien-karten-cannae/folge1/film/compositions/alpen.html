@@ -63,7 +63,7 @@
     <rect width="1920" height="1080" fill="#eadbb6" opacity="0.12"/>
   </svg>
   <div class="card" id="alpen-alp-c" style="left:64px;bottom:52px;padding:12px 22px;font-size:32px;font-weight:900">Alpen · 15 Tage <span style="font-weight:700;opacity:.72">· Polybios 3,56</span></div>
-</div><div id="alpen-chap" class="card tc" style="transform:translateX(-50%)"><div style="font-size:28px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;opacity:.75">Kapitel 2</div><div class="h1">Hannibals Alpenüberquerung</div><div class="bar"></div></div></div><!--hud-->
+</div><div id="alpen-chap" class="card tc" style="max-width:940px"><div style="font-size:28px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;opacity:.75">Kapitel 2</div><div class="h1" style="font-size:50px;white-space:normal;line-height:1.1">Hannibals Alpenüberquerung</div><div class="bar"></div></div></div><!--hud-->
 </div>
 <script>
 (function() {
@@ -115,24 +115,24 @@ function alpen(t0, t1) {
 }
 camSet(0.86, 12, 1150, 900);
 show("d-nk", 0.2); show("p-nk", 0.4);
-cardIn("mon", 2.46); cardOut("mon", 6.39);
-alpen(6.29, 10.90);
-cardIn("srcl", 10.90, "l");
-draw("a-route", 10.90, 8.66, "power1.inOut");
-cam(10.90, 8.66, 0.82, 12, 1100, 760);
-show("p-rh", 14.79); show("p-alp", 16.96); show("p-po", 18.69);
-cam(19.96, 9.40, 1.0, 14, 1854, 706);
-show("army", 21.48); cardIn("bars", 21.48); barTo("b1", 23.72, 92);
-tl.to("#" + $("b2w"), { opacity: 1, duration: 0.4 }, 29.36); barTo("b2", 31.80, 52, 1.4);
-tl.to("#" + $("army"), { scale: 0.6, transformOrigin: "50% 50%", x: 242, y: -125, duration: 2.0, ease: "power2.inOut" }, 30.99);
-tl.to("#" + $("b3"), { opacity: 1, duration: 0.5 }, 37.90); pulse("army", 40.23, 1.3);
-pulse("bars", 44.84, 1.03);
-cardOut("bars", 51.40);
-cam(51.60, 7.00, 0.92, 12, 1844, 902);
-show("d-lac", 53.58); show("p-lac", 54.57); pulse("d-lac", 55.56, 1.5);
-cardIn("liv", 58.60); pulse("liv", 68.23, 1.03); cardOut("liv", 71.03);
-cam(71.13, 7.74, 1.05, 14, 1585, 663);
-pulse("army", 75.05, 1.4);
+cardIn("mon", 2.42); cardOut("mon", 6.29);
+alpen(6.19, 10.73);
+cardIn("srcl", 10.73, "l");
+draw("a-route", 10.73, 8.71, "power1.inOut");
+cam(10.73, 8.71, 0.82, 12, 1100, 760);
+show("p-rh", 14.65); show("p-alp", 16.83); show("p-po", 18.57);
+cam(19.84, 8.88, 1.0, 14, 1854, 706);
+show("army", 21.17); cardIn("bars", 21.17); barTo("b1", 23.32, 92);
+tl.to("#" + $("b2w"), { opacity: 1, duration: 0.4 }, 28.73); barTo("b2", 31.35, 52, 1.4);
+tl.to("#" + $("army"), { scale: 0.6, transformOrigin: "50% 50%", x: 242, y: -125, duration: 2.0, ease: "power2.inOut" }, 30.48);
+tl.to("#" + $("b3"), { opacity: 1, duration: 0.5 }, 37.87); pulse("army", 40.18, 1.3);
+pulse("bars", 44.73, 1.03);
+cardOut("bars", 51.13);
+cam(51.33, 6.96, 0.92, 12, 1844, 902);
+show("d-lac", 53.30); show("p-lac", 54.28); pulse("d-lac", 55.27, 1.5);
+cardIn("liv", 58.30); pulse("liv", 68.35, 1.03); cardOut("liv", 71.37);
+cam(71.47, 7.47, 1.05, 14, 1585, 663);
+pulse("army", 75.23, 1.4);
 
 cardIn("chap", 0.15, "u"); cardOut("chap", 3.30);
 

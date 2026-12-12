@@ -58,7 +58,7 @@ def scene(cid, ctx, body, script, title=None):
     """Schreibt compositions/<cid>.html."""
     chap = ""
     if title:
-        chap = card(f"{cid}-chap", "tc", f'<div style="font-size:28px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;opacity:.75">Kapitel {ctx.ci}</div><div class="h1">{esc(title)}</div><div class="bar"></div>', "transform:translateX(-50%)")
+        chap = card(f"{cid}-chap", "tc", f'<div style="font-size:28px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;opacity:.75">Kapitel {ctx.ci}</div><div class="h1" style="font-size:50px;white-space:normal;line-height:1.1">{esc(title)}</div><div class="bar"></div>', "max-width:940px")
         script += f'\ncardIn("chap", 0.15, "u"); cardOut("chap", {max(2.6, min(4.0, ctx.T(0) + 2.4)):.2f});\n'
     body = re.sub(r"transform:translate(X)?\((-50%)(,-50%)?\);?", "", body)
     drift = f"""
@@ -472,9 +472,9 @@ def s_folgen():
             + ov_html)
     body = AT.world_div(p, atlas_svg(p, ex)) + hud(p, hudh, "Jahr", "216 v. Chr.")
     js = AT.js() + ov_js + f"""
-camSet(1.25, 14, {PL['cannae'][0] - 520:.0f}, {PL['cannae'][1] - 60:.0f});
+camSet(1.25, 14, {PL['cannae'][0] + 380:.0f}, {PL['cannae'][1] - 60:.0f});
 show("m-can", 0.3); show("p-can", 0.5);
-cam(0, {c.T(7):.2f}, 1.32, 15, {PL['cannae'][0] - 560:.0f}, {PL['cannae'][1] - 40:.0f});
+cam(0, {c.T(7):.2f}, 1.32, 15, {PL['cannae'][0] + 420:.0f}, {PL['cannae'][1] - 40:.0f});
 cardIn("loss", {c.T(0, 0.3):.2f}); barTo("l1", {c.T(1, 0.15):.2f}, 70); barTo("l2", {c.T(1, 0.6):.2f}, 48);
 tl.to("#" + $("lsp"), {{ opacity: 1, duration: 0.4 }}, {c.T(2):.2f});
 tl.to("#" + $("lgef"), {{ opacity: 1, duration: 0.4 }}, {c.T(3):.2f}); tl.to("#" + $("lg1"), {{ opacity: 1, duration: 0.3 }}, {c.T(4):.2f}); tl.to("#" + $("lg2"), {{ opacity: 1, duration: 0.3 }}, {c.T(5):.2f});

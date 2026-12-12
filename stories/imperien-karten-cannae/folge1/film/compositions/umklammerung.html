@@ -81,7 +81,7 @@
     <rect width="1920" height="1080" fill="#eadbb6" opacity="0.15"/>
   </svg>
   <div class="card" id="umklammerung-rei-c" style="left:64px;bottom:52px;padding:12px 22px;font-size:32px;font-weight:900;color:#9c1f18">Hasdrubals Reiterei am Aufidus <span style="font-weight:700;opacity:.72;color:#3a2814">· Polybios 3,115</span></div>
-</div><div id="umklammerung-chap" class="card tc" style="transform:translateX(-50%)"><div style="font-size:28px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;opacity:.75">Kapitel 5</div><div class="h1">Die Zangentaktik: doppelte Umklammerung</div><div class="bar"></div></div></div><!--hud-->
+</div><div id="umklammerung-chap" class="card tc" style="max-width:940px"><div style="font-size:28px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;opacity:.75">Kapitel 5</div><div class="h1" style="font-size:50px;white-space:normal;line-height:1.1">Die Zangentaktik: doppelte Umklammerung</div><div class="bar"></div></div></div><!--hud-->
 </div>
 <script>
 (function() {
@@ -117,7 +117,7 @@ function barTo(id, t, pct, d) { tl.to("#" + $(id), { width: pct + "%", duration:
 document.querySelectorAll('[id^="umklammerung-"].card.cc').forEach(e => gsap.set(e, { xPercent: -50, yPercent: -50 }));
 document.querySelectorAll('[id^="umklammerung-"].card.tc').forEach(e => gsap.set(e, { xPercent: -50 }));
 gsap.set(W.parentElement, { x: -14, y: 6 });
-tl.to(W.parentElement, { x: 14, y: -6, duration: 4.0, ease: "sine.inOut", yoyo: true, repeat: 31 }, 0);
+tl.to(W.parentElement, { x: 14, y: -6, duration: 4.0, ease: "sine.inOut", yoyo: true, repeat: 30 }, 0);
 
 const WC = [1060, 750];
 const U = {"rinf": {"x": 1190, "y": 975, "rotation": 0, "scaleX": 1, "scaleY": 1, "opacity": 1}, "rcr": {"x": 1630, "y": 920, "opacity": 1, "scaleY": 1}, "rcl": {"x": 770, "y": 920, "opacity": 1, "scaleY": 1}, "afl": {"x": 835, "y": 650, "rotation": 0, "scaleX": 1, "scaleY": 1, "opacity": 1}, "afr": {"x": 1545, "y": 650, "rotation": 0, "scaleX": 1, "scaleY": 1, "opacity": 1}, "num": {"x": 640, "y": 655, "opacity": 1, "scaleY": 1}, "has": {"x": 1720, "y": 655, "opacity": 1, "scaleY": 1, "rotation": 0}};
@@ -157,72 +157,72 @@ function reiterei(t0, t1) {
   tl.to("#" + $("rei"), { opacity: 0, duration: 0.5 }, t1 - 0.5);
 }
 cresShow(0); camSet(0.90, 20, 1390, 880);
-cam(0, 13.90, 0.92, 21, 1400, 870);
-cardIn("phases", 4.26, "u"); cardIn("srcl", 4.93, "l");
-show("l-sk", 8.02); skirm(8.02, 5.48); hide("l-sk", 13.50);
-tl.to("#" + $("ph1"), { opacity: 1, backgroundColor: "rgba(180,42,34,0.18)", duration: 0.3 }, 13.90);
-tl.to("#" + $("ph2"), { opacity: 0.35, backgroundColor: "rgba(0,0,0,0)", duration: 0.3 }, 13.90);
-tl.to("#" + $("ph3"), { opacity: 0.35, backgroundColor: "rgba(0,0,0,0)", duration: 0.3 }, 13.90);
-tl.to("#" + $("ph4"), { opacity: 0.35, backgroundColor: "rgba(0,0,0,0)", duration: 0.3 }, 13.90);
+cam(0, 13.24, 0.92, 21, 1400, 870);
+cardIn("phases", 4.39, "u"); cardIn("srcl", 5.09, "l");
+show("l-sk", 8.29); skirm(8.29, 4.55); hide("l-sk", 12.84);
+tl.to("#" + $("ph1"), { opacity: 1, backgroundColor: "rgba(180,42,34,0.18)", duration: 0.3 }, 13.24);
+tl.to("#" + $("ph2"), { opacity: 0.35, backgroundColor: "rgba(0,0,0,0)", duration: 0.3 }, 13.24);
+tl.to("#" + $("ph3"), { opacity: 0.35, backgroundColor: "rgba(0,0,0,0)", duration: 0.3 }, 13.24);
+tl.to("#" + $("ph4"), { opacity: 0.35, backgroundColor: "rgba(0,0,0,0)", duration: 0.3 }, 13.24);
 
-cam(13.90, 17.10, 0.96, 22, 1430, 860);
-reiterei(15.40, 18.81);
-draw("a-cav", 18.71, 0.9, "power3.out"); mv("has", 20.25, 1.4, { x: 1660, y: 900 }, "power3.out");
-mv("rcr", 21.80, 1.8, { x: 1740, y: 1280, opacity: 0 }, "power2.in"); show("l-has", 20.25); hide("a-cav", 26.73);
-tl.to("#" + $("l-has"), { x: -60, y: 220, duration: 1.4, ease: "power3.out" }, 20.25);
-show("flank", 26.83); tl.to("#" + $("flank"), { opacity: 0.4, duration: 0.4, yoyo: true, repeat: 3 }, 27.96); hide("flank", 30.80); hide("l-has", 30.60);
-tl.to("#" + $("ph1"), { opacity: 0.55, backgroundColor: "rgba(0,0,0,0)", duration: 0.3 }, 31.00);
-tl.to("#" + $("ph2"), { opacity: 1, backgroundColor: "rgba(180,42,34,0.18)", duration: 0.3 }, 31.00);
-tl.to("#" + $("ph3"), { opacity: 0.35, backgroundColor: "rgba(0,0,0,0)", duration: 0.3 }, 31.00);
-tl.to("#" + $("ph4"), { opacity: 0.35, backgroundColor: "rgba(0,0,0,0)", duration: 0.3 }, 31.00);
+cam(13.24, 16.77, 0.96, 22, 1430, 860);
+reiterei(15.15, 18.32);
+draw("a-cav", 18.21, 0.9, "power3.out"); mv("has", 19.80, 1.4, { x: 1660, y: 900 }, "power3.out");
+mv("rcr", 21.39, 1.8, { x: 1740, y: 1280, opacity: 0 }, "power2.in"); show("l-has", 19.80); hide("a-cav", 26.45);
+tl.to("#" + $("l-has"), { x: -60, y: 220, duration: 1.4, ease: "power3.out" }, 19.80);
+show("flank", 26.55); tl.to("#" + $("flank"), { opacity: 0.4, duration: 0.4, yoyo: true, repeat: 3 }, 27.47); hide("flank", 29.81); hide("l-has", 29.61);
+tl.to("#" + $("ph1"), { opacity: 0.55, backgroundColor: "rgba(0,0,0,0)", duration: 0.3 }, 30.01);
+tl.to("#" + $("ph2"), { opacity: 1, backgroundColor: "rgba(180,42,34,0.18)", duration: 0.3 }, 30.01);
+tl.to("#" + $("ph3"), { opacity: 0.35, backgroundColor: "rgba(0,0,0,0)", duration: 0.3 }, 30.01);
+tl.to("#" + $("ph4"), { opacity: 0.35, backgroundColor: "rgba(0,0,0,0)", duration: 0.3 }, 30.01);
 
-cam(31.00, 26.80, 0.95, 22, 1390, 850);
-draw("a-push", 32.69, 1.0); draw("a-push2", 32.69, 1.0); show("l-kar", 33.86);
-mv("rinf", 34.44, 4.08, { y: 930 }); tl.to(["#" + $("a-push"), "#" + $("a-push2")], { y: -45, duration: 4.08, ease: "power2.inOut" }, 34.44);
-cres(780, 38.93, 2.95); mv("rinf", 38.93, 2.95, { y: 900 });
-tl.to(["#" + $("a-push"), "#" + $("a-push2")], { y: -75, duration: 2.95, ease: "power2.inOut" }, 38.93);
-hide("l-kar", 42.27);
-cres(700, 42.27, 1.0); cres(520, 43.27, 2.77); mv("rinf", 42.27, 3.77, { y: 855 });
-tl.to(["#" + $("a-push"), "#" + $("a-push2")], { y: -120, duration: 3.77, ease: "power2.inOut" }, 42.27);
-hide("a-push", 46.05); hide("a-push2", 46.05);
-tl.to("#" + $("pocket"), { opacity: 0.22, duration: 0.6 }, 48.02); hide("pocket", 51.99);
-show("l-rom", 52.09); pulse("rinf", 54.21, 1.03); hide("l-rom", 57.40);
-tl.to("#" + $("ph1"), { opacity: 0.55, backgroundColor: "rgba(0,0,0,0)", duration: 0.3 }, 57.79);
-tl.to("#" + $("ph2"), { opacity: 0.55, backgroundColor: "rgba(0,0,0,0)", duration: 0.3 }, 57.79);
-tl.to("#" + $("ph3"), { opacity: 1, backgroundColor: "rgba(180,42,34,0.18)", duration: 0.3 }, 57.79);
-tl.to("#" + $("ph4"), { opacity: 0.35, backgroundColor: "rgba(0,0,0,0)", duration: 0.3 }, 57.79);
+cam(30.01, 25.81, 0.95, 22, 1390, 850);
+draw("a-push", 32.43, 1.0); draw("a-push2", 32.43, 1.0); show("l-kar", 33.51);
+mv("rinf", 34.04, 3.77, { y: 930 }); tl.to(["#" + $("a-push"), "#" + $("a-push2")], { y: -45, duration: 3.77, ease: "power2.inOut" }, 34.04);
+cres(780, 38.22, 2.30); mv("rinf", 38.22, 2.30, { y: 900 });
+tl.to(["#" + $("a-push"), "#" + $("a-push2")], { y: -75, duration: 2.30, ease: "power2.inOut" }, 38.22);
+hide("l-kar", 40.91);
+cres(700, 40.91, 1.0); cres(520, 41.91, 2.39); mv("rinf", 40.91, 3.39, { y: 855 });
+tl.to(["#" + $("a-push"), "#" + $("a-push2")], { y: -120, duration: 3.39, ease: "power2.inOut" }, 40.91);
+hide("a-push", 44.30); hide("a-push2", 44.30);
+tl.to("#" + $("pocket"), { opacity: 0.22, duration: 0.6 }, 46.13); hide("pocket", 49.76);
+show("l-rom", 49.86); pulse("rinf", 52.09, 1.03); hide("l-rom", 55.42);
+tl.to("#" + $("ph1"), { opacity: 0.55, backgroundColor: "rgba(0,0,0,0)", duration: 0.3 }, 55.82);
+tl.to("#" + $("ph2"), { opacity: 0.55, backgroundColor: "rgba(0,0,0,0)", duration: 0.3 }, 55.82);
+tl.to("#" + $("ph3"), { opacity: 1, backgroundColor: "rgba(180,42,34,0.18)", duration: 0.3 }, 55.82);
+tl.to("#" + $("ph4"), { opacity: 0.35, backgroundColor: "rgba(0,0,0,0)", duration: 0.3 }, 55.82);
 
-show("l-afl", 60.14); show("l-afr", 60.67); pulse("afl", 61.73); pulse("afr", 61.73);
-cam(59.61, 15.64, 0.97, 22, 1395, 880);
-hide("l-afl", 71.25); hide("l-afr", 71.25);
-draw("a-afl", 71.25, 1.0, "power3.out"); draw("a-afr", 71.25, 1.0, "power3.out"); phaseFlank(71.97, 1.8);
-show("l-afl2", 73.25); show("l-afr2", 73.25);
-hide("a-afl", 75.25); hide("a-afr", 75.25);
-tl.to("#" + $("ph1"), { opacity: 0.55, backgroundColor: "rgba(0,0,0,0)", duration: 0.3 }, 75.25);
-tl.to("#" + $("ph2"), { opacity: 0.55, backgroundColor: "rgba(0,0,0,0)", duration: 0.3 }, 75.25);
-tl.to("#" + $("ph3"), { opacity: 0.55, backgroundColor: "rgba(0,0,0,0)", duration: 0.3 }, 75.25);
-tl.to("#" + $("ph4"), { opacity: 1, backgroundColor: "rgba(180,42,34,0.18)", duration: 0.3 }, 75.25);
+show("l-afl", 58.47); show("l-afr", 58.93); pulse("afl", 59.84); pulse("afr", 59.84);
+cam(58.01, 14.51, 0.97, 22, 1395, 880);
+hide("l-afl", 69.01); hide("l-afr", 69.01);
+draw("a-afl", 69.01, 1.0, "power3.out"); draw("a-afr", 69.01, 1.0, "power3.out"); phaseFlank(69.63, 1.8);
+show("l-afl2", 71.01); show("l-afr2", 71.01);
+hide("a-afl", 72.52); hide("a-afr", 72.52);
+tl.to("#" + $("ph1"), { opacity: 0.55, backgroundColor: "rgba(0,0,0,0)", duration: 0.3 }, 72.52);
+tl.to("#" + $("ph2"), { opacity: 0.55, backgroundColor: "rgba(0,0,0,0)", duration: 0.3 }, 72.52);
+tl.to("#" + $("ph3"), { opacity: 0.55, backgroundColor: "rgba(0,0,0,0)", duration: 0.3 }, 72.52);
+tl.to("#" + $("ph4"), { opacity: 1, backgroundColor: "rgba(180,42,34,0.18)", duration: 0.3 }, 72.52);
 
-hide("l-afl2", 77.00); hide("l-afr2", 77.00);
-cam(75.25, 17.33, 0.93, 20, 1380, 920);
-draw("a-has1", 77.00, 6.30);
-tl.to("#" + $("has"), { keyframes: [{ x: 1650, y: 1130 }, { x: 1200, y: 1190 }, { x: 860, y: 1080 }], duration: 6.30, ease: "power1.inOut" }, 77.63);
-show("l-rcl", 83.71); draw("a-flee", 84.59, 1.0); mv("rcl", 85.03, 1.6, { x: 520, y: 1240, opacity: 0 }, "power2.in"); hide("l-rcl", 86.36);
-mv("num", 85.47, 1.8, { x: 380, y: 1300, opacity: 0 }, "power2.in"); hide("a-flee", 88.13); hide("a-has1", 88.13);
-draw("a-has2", 88.53, 0.9); mv("has", 88.89, 1.0, { x: 1130, y: 1030 }); rearBar(90.35); mv("has", 91.08, 0.3, { opacity: 0 }); hide("a-has2", 92.18);
-show("l-rear", 91.45);
-ring(92.58); show("l-karth", 94.45); show("l-afl2", 95.70); show("l-afr2", 95.70);
-tl.to("#" + $("rinf"), { scaleX: 0.95, scaleY: 0.93, duration: 1.6, ease: "power2.inOut" }, 92.58);
-cam(92.58, 20.40, 0.90, 19, 1390, 905);
-ringPulse(100.55);
-cardOut("phases", 103.85); cardIn("dbl", 104.05, "u");
-cardIn("phases", 106.45, "u"); [1, 2, 3, 4].forEach((k, i) => tl.to("#" + $("ph" + k), { opacity: 1, backgroundColor: "rgba(180,42,34,0.18)", duration: 0.3 }, 106.45 + i * 1.53));
-cardOut("dbl", 106.35);
-cardOut("phases", 112.88);
-cardIn("deut", 112.98); tl.to("." + $("rir1") + ", ." + $("rir2"), { opacity: 0.55, duration: 0.8 }, 115.38); cardOut("deut", 121.19);
-tl.to("." + $("rir1") + ", ." + $("rir2"), { opacity: 1, duration: 0.6 }, 121.29);
-cardIn("paul", 121.39); cardOut("paul", 124.34); cardIn("varr", 124.44); cardOut("varr", 128.27);
-cam(112.98, 15.79, 0.86, 17, 1395, 900);
+hide("l-afl2", 74.91); hide("l-afr2", 74.91);
+cam(72.52, 15.90, 0.93, 20, 1380, 920);
+draw("a-has1", 74.91, 5.61);
+tl.to("#" + $("has"), { keyframes: [{ x: 1650, y: 1130 }, { x: 1200, y: 1190 }, { x: 860, y: 1080 }], duration: 5.61, ease: "power1.inOut" }, 75.47);
+show("l-rcl", 80.92); draw("a-flee", 81.66, 1.0); mv("rcl", 82.03, 1.6, { x: 520, y: 1240, opacity: 0 }, "power2.in"); hide("l-rcl", 83.14);
+mv("num", 82.40, 1.8, { x: 380, y: 1300, opacity: 0 }, "power2.in"); hide("a-flee", 84.61); hide("a-has1", 84.61);
+draw("a-has2", 85.01, 0.9); mv("has", 85.31, 1.0, { x: 1130, y: 1030 }); rearBar(86.51); mv("has", 87.11, 0.3, { opacity: 0 }); hide("a-has2", 88.02);
+show("l-rear", 87.42);
+ring(88.42); show("l-karth", 90.41); show("l-afl2", 91.74); show("l-afr2", 91.74);
+tl.to("#" + $("rinf"), { scaleX: 0.95, scaleY: 0.93, duration: 1.6, ease: "power2.inOut" }, 88.42);
+cam(88.42, 20.61, 0.90, 19, 1390, 905);
+ringPulse(96.75);
+cardOut("phases", 99.98); cardIn("dbl", 100.18, "u");
+cardIn("phases", 102.13, "u"); [1, 2, 3, 4].forEach((k, i) => tl.to("#" + $("ph" + k), { opacity: 1, backgroundColor: "rgba(180,42,34,0.18)", duration: 0.3 }, 102.13 + i * 1.62));
+cardOut("dbl", 102.03);
+cardOut("phases", 108.92);
+cardIn("deut", 109.02); tl.to("." + $("rir1") + ", ." + $("rir2"), { opacity: 0.55, duration: 0.8 }, 111.22); cardOut("deut", 116.56);
+tl.to("." + $("rir1") + ", ." + $("rir2"), { opacity: 1, duration: 0.6 }, 116.66);
+cardIn("paul", 116.76); cardOut("paul", 119.74); cardIn("varr", 119.84); cardOut("varr", 124.25);
+cam(109.02, 15.73, 0.86, 17, 1395, 900);
 
 cardIn("chap", 0.15, "u"); cardOut("chap", 3.30);
 

@@ -136,22 +136,22 @@ function phasePush(t, d) { mv("rinf", t, d, { y: 855 }); cres(520, t, d); }
 function rearBar(t) { tl.fromTo("#" + $("rear"), { opacity: 0, scaleX: 0.1, transformOrigin: "0% 50%" }, { opacity: 1, scaleX: 1, duration: 0.9, ease: "power3.out", immediateRender: false }, t); }
 
 camSet(0.86, 12, 1400, 840);
-cam(0, 15.12, 0.92, 20, 1390, 880);
+cam(0, 16.04, 0.92, 20, 1390, 880);
 grow(["rinf", "rcr", "rcl"], 1.40); cresShow(2.20); grow(["afl", "afr", "num", "has"], 2.60, 0.1);
-show("l-rom", 7.49); cardIn("cmp", 7.85);
-show("l-karth", 11.56);
-hide("l-rom", 15.12); hide("l-karth", 15.12); cardOut("cmp", 15.12);
-phasePush(15.22, 1.4); phaseFlank(16.32, 1.3);
-draw("a-fast", 17.12, 1.0); mv("has", 17.12, 1.0, { x: 1330, y: 1025 });
-mv("num", 16.72, 1.2, { x: 420, y: 1240, opacity: 0 }); mv("rcl", 16.32, 1.2, { x: 520, y: 1260, opacity: 0 }); mv("rcr", 16.12, 1.2, { x: 1760, y: 1280, opacity: 0 });
-rearBar(17.92); mv("has", 18.12, 0.3, { opacity: 0 }); hide("a-fast", 18.52); ring(18.12);
-cam(15.12, 6.06, 0.96, 22, 1390, 900);
-cardIn("q", 21.18, "u"); ringPulse(22.40); cardOut("q", 24.44);
-cardIn("srcl", 18.52, "l"); cardOut("srcl", 24.89);
-cam(21.18, 12.50, 0.84, 16, 1395, 880);
-tl.to("#" + $("world"), { filter: "blur(5px) brightness(0.9)", duration: 0.6 }, 24.69); cardIn("title", 24.89, "z");
-cardOut("title", 30.75); tl.to("#" + $("world"), { filter: "blur(0px) brightness(1)", duration: 0.6 }, 30.75);
-tl.to("#" + $("yv"), { opacity: 0, duration: 0.25, yoyo: true, repeat: 1 }, 30.46); setText("yv", 30.71, "218 v. Chr."); setText("yk", 30.71, "zurück nach");
+show("l-rom", 7.76); cardIn("cmp", 8.13);
+show("l-karth", 12.03);
+hide("l-rom", 16.04); hide("l-karth", 16.04); cardOut("cmp", 16.04);
+phasePush(16.14, 1.4); phaseFlank(17.24, 1.3);
+draw("a-fast", 18.04, 1.0); mv("has", 18.04, 1.0, { x: 1330, y: 1025 });
+mv("num", 17.64, 1.2, { x: 420, y: 1240, opacity: 0 }); mv("rcl", 17.24, 1.2, { x: 520, y: 1260, opacity: 0 }); mv("rcr", 17.04, 1.2, { x: 1760, y: 1280, opacity: 0 });
+rearBar(18.84); mv("has", 19.04, 0.3, { opacity: 0 }); hide("a-fast", 19.44); ring(19.04);
+cam(16.04, 5.95, 0.96, 22, 1390, 900);
+cardIn("q", 21.98, "u"); ringPulse(23.30); cardOut("q", 25.47);
+cardIn("srcl", 19.44, "l"); cardOut("srcl", 25.92);
+cam(21.98, 12.72, 0.84, 16, 1395, 880);
+tl.to("#" + $("world"), { filter: "blur(5px) brightness(0.9)", duration: 0.6 }, 25.72); cardIn("title", 25.92, "z");
+cardOut("title", 31.81); tl.to("#" + $("world"), { filter: "blur(0px) brightness(1)", duration: 0.6 }, 31.81);
+tl.to("#" + $("yv"), { opacity: 0, duration: 0.25, yoyo: true, repeat: 1 }, 31.53); setText("yv", 31.78, "218 v. Chr."); setText("yk", 31.78, "zurück nach");
 
 window.__timelines = window.__timelines || {};
 window.__timelines["hook"] = tl;

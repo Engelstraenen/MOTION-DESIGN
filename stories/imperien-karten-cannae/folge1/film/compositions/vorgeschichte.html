@@ -56,7 +56,7 @@
  <div class="barlbl">Umstrittene Zahl → Spanne, „geschätzt“, mit Quelle</div>
  <div class="barbox" style="height:40px"><div class="barfill" style="left:30%;width:40%;background:repeating-linear-gradient(90deg,#b42a22 0 14px,#c9584f 14px 22px)"></div></div>
  <div style="display:flex;justify-content:space-between;font-size:28px;font-weight:800;margin-top:6px"><span style="margin-left:27%">Quelle A</span><span style="margin-right:27%">Quelle B</span></div>
-</div></div><div id="vorgeschichte-srcl" class="card bl" style="">Kartengrundlage: Natural Earth · Machtbereiche schematisch</div><div id="vorgeschichte-chap" class="card tc" style="transform:translateX(-50%)"><div style="font-size:28px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;opacity:.75">Kapitel 1</div><div class="h1">Vorgeschichte: Der Zweite Punische Krieg</div><div class="bar"></div></div></div><!--hud-->
+</div></div><div id="vorgeschichte-srcl" class="card bl" style="">Kartengrundlage: Natural Earth · Machtbereiche schematisch</div><div id="vorgeschichte-chap" class="card tc" style="max-width:940px"><div style="font-size:28px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;opacity:.75">Kapitel 1</div><div class="h1" style="font-size:50px;white-space:normal;line-height:1.1">Vorgeschichte: Der Zweite Punische Krieg</div><div class="bar"></div></div></div><!--hud-->
 </div>
 <script>
 (function() {
@@ -96,32 +96,32 @@ tl.to(W.parentElement, { x: 14, y: -6, duration: 4.0, ease: "sine.inOut", yoyo: 
 const WC = [1700.0, 1100.0];
 
 camSet(0.66, 8, 1450, 1000);
-cam(0, 29.06, 0.70, 10, 1500, 1020);
-show("reg-rom", 6.19, 1.0); show("d-rom", 7.16); show("p-rom", 7.64); show("p-it", 8.61);
-show("reg-kaf", 11.42, 1.0); show("d-kar", 12.56); show("p-kar", 13.14);
-cardIn("leg", 17.54); cardIn("srcl", 23.48, "l"); cardOut("leg", 29.06);
-cam(29.06, 9.82, 0.95, 12, 1124, 1158);
-show("reg-kes", 29.06, 1.0); show("p-sp", 29.79);
-show("d-nk", 31.88); show("p-nk", 33.20); pulse("d-nk", 35.18, 1.4);
-tl.to("#" + $("yv"), { opacity: 0, duration: 0.2, yoyo: true, repeat: 1 }, 35.51); setText("yv", 35.71, "218 v. Chr."); setText("yk", 35.71, "Jahr");
-cam(38.88, 7.64, 0.72, 10, 1450, 980);
-draw("a-it", 38.88, 1.8); cardIn("krieg", 43.29, "u"); cardOut("krieg", 46.91);
-cardOut("srcl", 46.31);
+cam(0, 28.33, 0.70, 10, 1500, 1020);
+show("reg-rom", 5.44, 1.0); show("d-rom", 6.29); show("p-rom", 6.72); show("p-it", 7.57);
+show("reg-kaf", 10.11, 1.0); show("d-kar", 11.29); show("p-kar", 11.88);
+cardIn("leg", 16.41); cardIn("srcl", 22.74, "l"); cardOut("leg", 28.33);
+cam(28.33, 10.21, 0.95, 12, 1124, 1158);
+show("reg-kes", 28.33, 1.0); show("p-sp", 29.00);
+show("d-nk", 30.96); show("p-nk", 32.40); pulse("d-nk", 34.55, 1.4);
+tl.to("#" + $("yv"), { opacity: 0, duration: 0.2, yoyo: true, repeat: 1 }, 34.91); setText("yv", 35.11, "218 v. Chr."); setText("yk", 35.11, "Jahr");
+cam(38.54, 6.99, 0.72, 10, 1450, 980);
+draw("a-it", 38.54, 1.8); cardIn("krieg", 42.74, "u"); cardOut("krieg", 45.92);
+cardOut("srcl", 45.32);
 // Quellen
-tl.to("#" + $("world"), { filter: "blur(6px) brightness(0.85)", duration: 0.6 }, 46.52);
-cardIn("q-panel", 47.84, "z");
-tl.to("#" + $("q-pol"), { opacity: 1, duration: 0.5 }, 52.84); tl.to("#" + $("q-liv"), { opacity: 0.35, duration: 0.5 }, 54.09);
-tl.to("#" + $("q-pol"), { scale: 1.03, duration: 0.4, yoyo: true, repeat: 1 }, 56.17);
-tl.to("#" + $("q-pol2"), { opacity: 1, duration: 0.5 }, 60.10); tl.to("#" + $("q-pol3"), { opacity: 1, duration: 0.5 }, 64.16);
-tl.to("#" + $("q-liv"), { opacity: 1, duration: 0.5 }, 69.62); tl.to("#" + $("q-liv2"), { opacity: 1, duration: 0.5 }, 77.33);
-tl.to("#" + $("q-ne"), { opacity: 1, duration: 0.5 }, 85.02);
-tl.to("#" + $("q-span"), { opacity: 1, duration: 0.6 }, 88.74);
-tl.fromTo("#" + $("q-span") + " .barfill", { scaleX: 0.1 }, { scaleX: 1, duration: 1.0, ease: "power3.out", immediateRender: false }, 89.93);
-cardOut("q-panel", 99.67); tl.to("#" + $("world"), { filter: "blur(0px) brightness(1)", duration: 0.6 }, 99.67);
-cam(46.52, 53.45, 0.74, 10, 1400, 1000);
-cam(99.97, 10.20, 0.86, 12, 1150, 880);
-pulse("d-nk", 101.45, 1.4);
-show("p-rh", 105.55); show("p-alp", 107.02);
+tl.to("#" + $("world"), { filter: "blur(6px) brightness(0.85)", duration: 0.6 }, 45.52);
+cardIn("q-panel", 47.08, "z");
+tl.to("#" + $("q-pol"), { opacity: 1, duration: 0.5 }, 52.70); tl.to("#" + $("q-liv"), { opacity: 0.35, duration: 0.5 }, 54.04);
+tl.to("#" + $("q-pol"), { scale: 1.03, duration: 0.4, yoyo: true, repeat: 1 }, 56.23);
+tl.to("#" + $("q-pol2"), { opacity: 1, duration: 0.5 }, 60.13); tl.to("#" + $("q-pol3"), { opacity: 1, duration: 0.5 }, 63.53);
+tl.to("#" + $("q-liv"), { opacity: 1, duration: 0.5 }, 68.87); tl.to("#" + $("q-liv2"), { opacity: 1, duration: 0.5 }, 77.13);
+tl.to("#" + $("q-ne"), { opacity: 1, duration: 0.5 }, 84.09);
+tl.to("#" + $("q-span"), { opacity: 1, duration: 0.6 }, 87.63);
+tl.fromTo("#" + $("q-span") + " .barfill", { scaleX: 0.1 }, { scaleX: 1, duration: 1.0, ease: "power3.out", immediateRender: false }, 88.78);
+cardOut("q-panel", 99.01); tl.to("#" + $("world"), { filter: "blur(0px) brightness(1)", duration: 0.6 }, 99.01);
+cam(45.52, 53.78, 0.74, 10, 1400, 1000);
+cam(99.31, 10.23, 0.86, 12, 1150, 880);
+pulse("d-nk", 100.97, 1.4);
+show("p-rh", 105.20); show("p-alp", 106.54);
 
 cardIn("chap", 0.15, "u"); cardOut("chap", 3.30);
 

@@ -2,20 +2,20 @@
 
 **Titelvorschlag:** Cannae: Wie Hannibal Rom in die Zange nahm
 
-Länge: 12:02 · Timing: geschätzt
+Länge: 12:00 · Timing: aus der fertigen Stimme
 
 ```
 Wie konnte ein kleineres Heer ein größeres vollständig einschließen? Folge 1 von „Imperien & Karten“: die Schlacht von Cannae, 216 v. Chr. – mit animierten Karten, nach Polybios und Livius.
 
 Kapitel
 00:00 Cannae 216 v. Chr.
-00:33 Rom gegen Karthago: der Zweite Punische Krieg
-02:23 Hannibals Alpenüberquerung
-03:42 Trebia und Trasimenischer See
+00:34 Rom gegen Karthago: der Zweite Punische Krieg
+02:24 Hannibals Alpenüberquerung
+03:43 Trebia und Trasimenischer See
 05:13 Die Aufstellung bei Cannae
-07:11 Die Zangentaktik von Cannae
-09:19 Die Folgen von Cannae
-11:08 Fazit und nächste Folge
+07:17 Die Zangentaktik von Cannae
+09:21 Die Folgen von Cannae
+11:07 Fazit und nächste Folge
 
 Quellen
 - Polybios, Historien, Buch 3 (Kap. 56, 60, 84, 107–118), engl. Übers. W. R. Paton, LacusCurtius:

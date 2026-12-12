@@ -78,7 +78,7 @@
 <div class="barbox"><div class="barfill" id="aufstellung-sb3" style="width:0%;background:#b42a22"></div></div>
 <div class="barlbl" style="color:#9c1f18">Karthago: ca. 10.000 Reiter</div>
 <div class="barbox"><div class="barfill" id="aufstellung-sb4" style="width:0%;background:#b42a22"></div></div></div>
-<div class="src">Polybios 3,113–114 · Livius 22,36; 22,46</div></div><div id="aufstellung-dir" class="card tr" style="width:640px"><div class="h2">Blickrichtung der Römer</div><div class="row"><span class="chip" style="background:#2a5aa6"></span><span>Polybios 3,114: nach Süden</span></div><div class="row"><span class="chip" style="background:#2a5aa6"></span><span>Livius 22,46: nach Norden</span></div><div class="src">Widerspruch – hier nicht entschieden</div></div><div id="aufstellung-wind" class="card tr" style="width:620px"><div class="h2">Wind „Vulturnus“</div><div class="row"><span class="chip" style="background:#3a2814"></span><span>bläst den Römern Staub ins Gesicht</span></div><div class="src">nach Livius 22,46</div></div><div id="aufstellung-sum" class="card tr" style="width:760px"><div class="h2">Zusammengefasst</div><div class="row"><span class="chip" style="background:#2a5aa6"></span><span>Rom: mehr Fußsoldaten, tiefe Mitte</span></div><div class="row"><span class="chip" style="background:#b42a22"></span><span>Karthago: mehr Reiter, vorgewölbte Mitte, starke Flanken</span></div><div class="src">Polybios 3,113–114</div></div><div id="aufstellung-srcl" class="card bl" style="">Aufstellung nach Polybios 3,113–114 · Lage und Ausrichtung schematisch</div><div id="aufstellung-chap" class="card tc" style="transform:translateX(-50%)"><div style="font-size:28px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;opacity:.75">Kapitel 4</div><div class="h1">Die Aufstellung bei Cannae</div><div class="bar"></div></div></div><!--hud-->
+<div class="src">Polybios 3,113–114 · Livius 22,36; 22,46</div></div><div id="aufstellung-dir" class="card tr" style="width:640px"><div class="h2">Blickrichtung der Römer</div><div class="row"><span class="chip" style="background:#2a5aa6"></span><span>Polybios 3,114: nach Süden</span></div><div class="row"><span class="chip" style="background:#2a5aa6"></span><span>Livius 22,46: nach Norden</span></div><div class="src">Widerspruch – hier nicht entschieden</div></div><div id="aufstellung-wind" class="card tr" style="width:620px"><div class="h2">Wind „Vulturnus“</div><div class="row"><span class="chip" style="background:#3a2814"></span><span>bläst den Römern Staub ins Gesicht</span></div><div class="src">nach Livius 22,46</div></div><div id="aufstellung-sum" class="card tr" style="width:760px"><div class="h2">Zusammengefasst</div><div class="row"><span class="chip" style="background:#2a5aa6"></span><span>Rom: mehr Fußsoldaten, tiefe Mitte</span></div><div class="row"><span class="chip" style="background:#b42a22"></span><span>Karthago: mehr Reiter, vorgewölbte Mitte, starke Flanken</span></div><div class="src">Polybios 3,113–114</div></div><div id="aufstellung-srcl" class="card bl" style="">Aufstellung nach Polybios 3,113–114 · Lage und Ausrichtung schematisch</div><div id="aufstellung-chap" class="card tc" style="max-width:940px"><div style="font-size:28px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;opacity:.75">Kapitel 4</div><div class="h1" style="font-size:50px;white-space:normal;line-height:1.1">Die Aufstellung bei Cannae</div><div class="bar"></div></div></div><!--hud-->
 </div>
 <script>
 (function() {
@@ -114,7 +114,7 @@ function barTo(id, t, pct, d) { tl.to("#" + $(id), { width: pct + "%", duration:
 document.querySelectorAll('[id^="aufstellung-"].card.cc').forEach(e => gsap.set(e, { xPercent: -50, yPercent: -50 }));
 document.querySelectorAll('[id^="aufstellung-"].card.tc').forEach(e => gsap.set(e, { xPercent: -50 }));
 gsap.set(W.parentElement, { x: -14, y: 6 });
-tl.to(W.parentElement, { x: 14, y: -6, duration: 4.0, ease: "sine.inOut", yoyo: true, repeat: 28 }, 0);
+tl.to(W.parentElement, { x: 14, y: -6, duration: 4.0, ease: "sine.inOut", yoyo: true, repeat: 29 }, 0);
 
 const WC = [1060, 750];
 const U = {"rinf": {"x": 1190, "y": 975, "rotation": 0, "scaleX": 1, "scaleY": 0.05, "opacity": 0}, "rcr": {"x": 1630, "y": 920, "opacity": 0, "scaleY": 0.05}, "rcl": {"x": 770, "y": 920, "opacity": 0, "scaleY": 0.05}, "afl": {"x": 835, "y": 650, "rotation": 0, "scaleX": 1, "scaleY": 0.05, "opacity": 0}, "afr": {"x": 1545, "y": 650, "rotation": 0, "scaleX": 1, "scaleY": 0.05, "opacity": 0}, "num": {"x": 640, "y": 655, "opacity": 0, "scaleY": 0.05}, "has": {"x": 1720, "y": 655, "opacity": 0, "scaleY": 0.05, "rotation": 0}};
@@ -145,36 +145,36 @@ function phasePush(t, d) { mv("rinf", t, d, { y: 855 }); cres(520, t, d); }
 function rearBar(t) { tl.fromTo("#" + $("rear"), { opacity: 0, scaleX: 0.1, transformOrigin: "0% 50%" }, { opacity: 1, scaleX: 1, duration: 0.9, ease: "power3.out", immediateRender: false }, t); }
 
 camSet(0.88, 18, 1410, 900);
-cam(0, 15.12, 0.90, 20, 1395, 880);
-cardIn("date", 2.05); cardOut("date", 6.97);
-show("area", 7.07); tl.to("#" + $("area"), { rotation: 4, transformOrigin: "50% 50%", duration: 3, ease: "sine.inOut" }, 7.07); hide("area", 14.72);
-pulse("riverlbl", 11.96, 1.08); pulse("town", 13.14, 1.1);
-grow(["rinf"], 15.12); cardIn("str", 15.12); barTo("sb1", 17.15, 80); tl.to("#" + $("sb1r"), { width: "7%", duration: 0.8, ease: "power2.out" }, 19.86);
-grow(["rcr", "rcl"], 22.30); tl.to("#" + $("sr2"), { opacity: 1, duration: 0.3 }, 22.30); barTo("sb2", 23.02, 6.5);
-tl.to("#" + $("sr3"), { opacity: 1, duration: 0.3 }, 26.29); barTo("sb3", 27.54, 40); barTo("sb4", 29.42, 10.5);
-cresShow(27.54); grow(["afl", "afr", "num", "has"], 28.17, 0.1);
-pulse("str", 33.94, 1.03); tl.to("#" + $("sb4"), { opacity: 0.6, duration: 0.3, yoyo: true, repeat: 3 }, 34.94);
-pulse("str", 39.09, 1.02); cardOut("str", 41.22);
-cardIn("srcl", 41.22, "l");
-show("l-tief", 41.58); pulse("rinf", 41.93, 1.04);
-tl.to("." + $("rir3") + ", ." + $("rir2"), { opacity: 0.75, duration: 0.4, yoyo: true, repeat: 1 }, 44.84);
-hide("l-tief", 48.62); show("l-rcr", 49.90); show("l-rcl", 51.80);
-cam(55.39, 25.93, 0.94, 21, 1395, 820);
-hide("l-rcr", 55.39); hide("l-rcl", 55.39);
-show("l-kar", 59.17); tl.to(CR, { c: 940, duration: 0.6, yoyo: true, repeat: 1, ease: "sine.inOut", onUpdate: setC }, 60.97);
-tl.to(CR, { c: 930, duration: 0.5, yoyo: true, repeat: 1, ease: "sine.inOut", onUpdate: setC }, 65.10);
-show("l-afl", 68.86); show("l-afr", 69.35); pulse("afl", 70.33); pulse("afr", 70.33);
-show("l-has", 75.84); show("l-num", 78.01); pulse("has", 76.20); pulse("num", 78.38);
-pulse("compass", 81.66, 1.3);
-cardIn("dir", 83.67); cardOut("dir", 93.99); pulse("srcl", 90.58, 1.04);
-cam(81.31, 19.41, 0.90, 19, 1390, 880);
-cardIn("wind", 94.19); show("wind", 94.81);
-tl.fromTo("." + $("wl"), { x: 0 }, { x: 120, duration: 6.13, ease: "none", stagger: 0.1, immediateRender: false }, 94.81);
-hide("wind", 100.32); cardOut("wind", 100.52);
-hide("l-kar", 100.72); hide("l-afl", 100.72); hide("l-afr", 100.72); hide("l-has", 100.72); hide("l-num", 100.72);
-cardIn("sum", 100.72); cardOut("sum", 113.68);
-cam(100.72, 17.50, 0.92, 21, 1385, 890);
-show("l-rom", 113.78); pulse("rinf", 115.08, 1.05);
+cam(0, 16.63, 0.90, 20, 1395, 880);
+cardIn("date", 2.10); cardOut("date", 7.16);
+show("area", 7.26); tl.to("#" + $("area"), { rotation: 4, transformOrigin: "50% 50%", duration: 3, ease: "sine.inOut" }, 7.26); hide("area", 16.23);
+pulse("riverlbl", 12.53, 1.08); pulse("town", 14.12, 1.1);
+grow(["rinf"], 16.63); cardIn("str", 16.63); barTo("sb1", 18.70, 80); tl.to("#" + $("sb1r"), { width: "7%", duration: 0.8, ease: "power2.out" }, 21.45);
+grow(["rcr", "rcl"], 23.92); tl.to("#" + $("sr2"), { opacity: 1, duration: 0.3 }, 23.92); barTo("sb2", 24.62, 6.5);
+tl.to("#" + $("sr3"), { opacity: 1, duration: 0.3 }, 27.86); barTo("sb3", 29.18, 40); barTo("sb4", 31.16, 10.5);
+cresShow(29.18); grow(["afl", "afr", "num", "has"], 29.84, 0.1);
+pulse("str", 36.03, 1.03); tl.to("#" + $("sb4"), { opacity: 0.6, duration: 0.3, yoyo: true, repeat: 3 }, 37.21);
+pulse("str", 42.10, 1.02); cardOut("str", 44.77);
+cardIn("srcl", 44.77, "l");
+show("l-tief", 45.17); pulse("rinf", 45.57, 1.04);
+tl.to("." + $("rir3") + ", ." + $("rir2"), { opacity: 0.75, duration: 0.4, yoyo: true, repeat: 1 }, 48.56);
+hide("l-tief", 52.21); show("l-rcr", 53.54); show("l-rcl", 55.52);
+cam(59.22, 26.12, 0.94, 21, 1395, 820);
+hide("l-rcr", 59.22); hide("l-rcl", 59.22);
+show("l-kar", 62.61); tl.to(CR, { c: 940, duration: 0.6, yoyo: true, repeat: 1, ease: "sine.inOut", onUpdate: setC }, 64.44);
+tl.to(CR, { c: 930, duration: 0.5, yoyo: true, repeat: 1, ease: "sine.inOut", onUpdate: setC }, 68.51);
+show("l-afl", 71.91); show("l-afr", 72.39); pulse("afl", 73.36); pulse("afr", 73.36);
+show("l-has", 79.15); show("l-num", 81.64); pulse("has", 79.57); pulse("num", 82.05);
+pulse("compass", 85.61, 1.3);
+cardIn("dir", 87.33); cardOut("dir", 97.93); pulse("srcl", 94.58, 1.04);
+cam(85.34, 19.51, 0.90, 19, 1390, 880);
+cardIn("wind", 98.13); show("wind", 98.76);
+tl.fromTo("." + $("wl"), { x: 0 }, { x: 120, duration: 6.33, ease: "none", stagger: 0.1, immediateRender: false }, 98.76);
+hide("wind", 104.45); cardOut("wind", 104.65);
+hide("l-kar", 104.85); hide("l-afl", 104.85); hide("l-afr", 104.85); hide("l-has", 104.85); hide("l-num", 104.85);
+cardIn("sum", 104.85); cardOut("sum", 119.49);
+cam(104.85, 18.75, 0.92, 21, 1385, 890);
+show("l-rom", 119.59); pulse("rinf", 120.72, 1.05);
 
 cardIn("chap", 0.15, "u"); cardOut("chap", 3.30);
 

@@ -159,27 +159,27 @@ function phasePush(t, d) { mv("rinf", t, d, { y: 855 }); cres(520, t, d); }
 function rearBar(t) { tl.fromTo("#" + $("rear"), { opacity: 0, scaleX: 0.1, transformOrigin: "0% 50%" }, { opacity: 1, scaleX: 1, duration: 0.9, ease: "power3.out", immediateRender: false }, t); }
 
 cresShow(0); camSet(0.86, 18, 1395, 890);
-cam(0, 20.24, 0.92, 21, 1390, 890);
+cam(0, 20.59, 0.92, 21, 1390, 890);
 const TW = document.getElementById(P + "tworld");
-const t2 = 8.72, d2 = 6.13;
+const t2 = 9.05, d2 = 6.20;
 phasePush(t2, d2 * 0.33); phaseFlank(t2 + d2 * 0.33, d2 * 0.3);
 draw("a-fast", t2 + d2 * 0.62, d2 * 0.25); mv("has", t2 + d2 * 0.62, d2 * 0.25, { x: 1330, y: 1025 });
 mv("num", t2 + d2 * 0.5, 1.0, { x: 420, y: 1240, opacity: 0 }); mv("rcl", t2 + d2 * 0.4, 1.0, { x: 520, y: 1260, opacity: 0 }); mv("rcr", t2 + d2 * 0.3, 1.0, { x: 1760, y: 1280, opacity: 0 });
 rearBar(t2 + d2 * 0.85); mv("has", t2 + d2 * 0.9, 0.3, { opacity: 0 }); hide("a-fast", t2 + d2 + 0.3); ring(t2 + d2 * 0.9);
-cardIn("merk", 6.25); tl.to("#" + $("m1"), { opacity: 1, duration: 0.3 }, t2); tl.to("#" + $("m2"), { opacity: 1, duration: 0.3 }, t2 + d2 * 0.33); tl.to("#" + $("m3"), { opacity: 1, duration: 0.3 }, t2 + d2 * 0.62);
-ringPulse(17.54); pulse("merk", 16.16, 1.03); cardOut("merk", 20.04);
+cardIn("merk", 6.57); tl.to("#" + $("m1"), { opacity: 1, duration: 0.3 }, t2); tl.to("#" + $("m2"), { opacity: 1, duration: 0.3 }, t2 + d2 * 0.33); tl.to("#" + $("m3"), { opacity: 1, duration: 0.3 }, t2 + d2 * 0.62);
+ringPulse(17.92); pulse("merk", 16.56, 1.03); cardOut("merk", 20.39);
 // Teaser
 gsap.set(TW, { transformOrigin: "50% 50%", scale: 0.66, rotationX: 8, x: -(1500 - 1700) * 0.66, y: -(1000 - 1100) * 0.66 });
-tl.to("#" + $("teaser"), { opacity: 1, duration: 0.8 }, 19.84);
-tl.to("#" + $("yv"), { opacity: 0, duration: 0.2, yoyo: true, repeat: 1 }, 22.89); setText("yv", 23.09, "1453"); setText("yk", 23.09, "Folge 2");
-tl.to(TW, { scale: 1.3, rotationX: 14, x: -(3134 - 1700) * 1.3, y: -(1026 - 1100) * 1.3, duration: 10.42, ease: "power2.inOut" }, 20.24);
-show("d-kon", 23.42); show("p-kon", 23.95); cardIn("f2", 22.89, "u");
-tl.to("#" + $("k-ring"), { opacity: 1, duration: 0.01 }, 27.36); tl.to("#" + $("k-ring"), { strokeDashoffset: 0, duration: 1.4, ease: "power2.inOut" }, 27.36);
-tl.to(TW, { scale: 1.36, duration: 23.40, ease: "none" }, 30.66);
-cardIn("qb", 31.06, "l"); cardOut("qb", 36.02); cardOut("f2", 35.82);
-tl.to("#" + $("end"), { opacity: 1, duration: 0.8 }, 38.46);
-tl.fromTo("#" + $("end"), { backgroundSize: "100%" }, { backgroundSize: "112%", duration: 15.60, ease: "none", immediateRender: false }, 38.46);
-tl.fromTo("#" + $("endttl"), { y: 0 }, { y: 14, duration: 3, ease: "sine.inOut", yoyo: true, repeat: 3, immediateRender: false }, 39.06);
+tl.to("#" + $("teaser"), { opacity: 1, duration: 0.8 }, 20.19);
+tl.to("#" + $("yv"), { opacity: 0, duration: 0.2, yoyo: true, repeat: 1 }, 22.95); setText("yv", 23.15, "1453"); setText("yk", 23.15, "Folge 2");
+tl.to(TW, { scale: 1.3, rotationX: 14, x: -(3134 - 1700) * 1.3, y: -(1026 - 1100) * 1.3, duration: 9.20, ease: "power2.inOut" }, 20.59);
+show("d-kon", 23.43); show("p-kon", 23.90); cardIn("f2", 22.95, "u");
+tl.to("#" + $("k-ring"), { opacity: 1, duration: 0.01 }, 26.94); tl.to("#" + $("k-ring"), { strokeDashoffset: 0, duration: 1.4, ease: "power2.inOut" }, 26.94);
+tl.to(TW, { scale: 1.36, duration: 23.16, ease: "none" }, 29.79);
+cardIn("qb", 30.19, "l"); cardOut("qb", 35.06); cardOut("f2", 34.86);
+tl.to("#" + $("end"), { opacity: 1, duration: 0.8 }, 37.35);
+tl.fromTo("#" + $("end"), { backgroundSize: "100%" }, { backgroundSize: "112%", duration: 15.60, ease: "none", immediateRender: false }, 37.35);
+tl.fromTo("#" + $("endttl"), { y: 0 }, { y: 14, duration: 3, ease: "sine.inOut", yoyo: true, repeat: 3, immediateRender: false }, 37.95);
 
 window.__timelines = window.__timelines || {};
 window.__timelines["schluss"] = tl;

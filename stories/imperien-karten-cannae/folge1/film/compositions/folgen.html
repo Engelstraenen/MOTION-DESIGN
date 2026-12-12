@@ -61,7 +61,7 @@
     <rect width="1920" height="1080" fill="#eadbb6" opacity="0.12"/>
   </svg>
   <div class="card" id="folgen-cap-c" style="left:64px;bottom:52px;padding:12px 22px;font-size:32px;font-weight:900">Capua (Kampanien) geht zu Hannibal über <span style="font-weight:700;opacity:.72">· Livius 23,7</span></div>
-</div><div id="folgen-chap" class="card tc" style="transform:translateX(-50%)"><div style="font-size:28px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;opacity:.75">Kapitel 6</div><div class="h1">Die Folgen von Cannae</div><div class="bar"></div></div></div><!--hud-->
+</div><div id="folgen-chap" class="card tc" style="max-width:940px"><div style="font-size:28px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;opacity:.75">Kapitel 6</div><div class="h1" style="font-size:50px;white-space:normal;line-height:1.1">Die Folgen von Cannae</div><div class="bar"></div></div></div><!--hud-->
 </div>
 <script>
 (function() {
@@ -97,7 +97,7 @@ function barTo(id, t, pct, d) { tl.to("#" + $(id), { width: pct + "%", duration:
 document.querySelectorAll('[id^="folgen-"].card.cc').forEach(e => gsap.set(e, { xPercent: -50, yPercent: -50 }));
 document.querySelectorAll('[id^="folgen-"].card.tc').forEach(e => gsap.set(e, { xPercent: -50 }));
 gsap.set(W.parentElement, { x: -14, y: 6 });
-tl.to(W.parentElement, { x: 14, y: -6, duration: 4.0, ease: "sine.inOut", yoyo: true, repeat: 26 }, 0);
+tl.to(W.parentElement, { x: 14, y: -6, duration: 4.0, ease: "sine.inOut", yoyo: true, repeat: 25 }, 0);
 const WC = [1700.0, 1100.0];
 
 function capua(t0, t1) {
@@ -110,34 +110,34 @@ function capua(t0, t1) {
   cardIn("cap-c", t0 + 0.6, "l");
   tl.to("#" + $("cap"), { opacity: 0, duration: 0.5 }, t1 - 0.5);
 }
-camSet(1.25, 14, 1589, 934);
+camSet(1.25, 14, 2489, 934);
 show("m-can", 0.3); show("p-can", 0.5);
-cam(0, 44.95, 1.32, 15, 1549, 954);
-cardIn("loss", 2.08); barTo("l1", 6.03, 70); barTo("l2", 8.39, 48);
-tl.to("#" + $("lsp"), { opacity: 1, duration: 0.4 }, 10.89);
-tl.to("#" + $("lgef"), { opacity: 1, duration: 0.4 }, 16.95); tl.to("#" + $("lg1"), { opacity: 1, duration: 0.3 }, 21.83); tl.to("#" + $("lg2"), { opacity: 1, duration: 0.3 }, 32.42);
-tl.to("#" + $("lkar"), { opacity: 1, duration: 0.4 }, 39.01); cardOut("loss", 45.25);
-tl.to("#" + $("world"), { filter: "brightness(0.9) saturate(0.7)", duration: 1.0 }, 44.95); tl.to("#" + $("world"), { filter: "brightness(1) saturate(1)", duration: 1.0 }, 49.06);
-cardIn("schw", 49.06); cardOut("schw", 53.48);
-cam(53.59, 22.83, 1.05, 12, 1980, 960);
-show("d-rom", 53.86); show("p-rom", 53.99);
-tl.to("#" + $("world"), { filter: "blur(5px) brightness(0.85)", duration: 0.6 }, 55.59); cardIn("quote", 56.28, "z");
-tl.to("#" + $("world"), { filter: "blur(0px) brightness(1)", duration: 0.6 }, 58.24); cardOut("quote", 58.14);
-draw("a-rom", 58.98, 1.6);
-tl.to("#" + $("world"), { filter: "blur(5px) brightness(0.85)", duration: 0.6 }, 63.30); cardIn("quote", 64.02, "z");
-tl.to("#" + $("qtag"), { opacity: 1, duration: 0.4 }, 70.95); cardOut("quote", 76.12); tl.to("#" + $("world"), { filter: "blur(0px) brightness(1)", duration: 0.6 }, 76.12);
-hide("a-rom", 76.42);
-cam(76.42, 13.69, 1.35, 14, 1999, 999);
-show("c-cap", 77.23); show("p-cap", 77.50); cardIn("srcl", 77.77, "l");
-capua(79.33, 83.78);
-tl.to("#" + $("c-cap"), { fill: "#b42a22", duration: 0.6 }, 83.58);
-tl.to("#" + $("w-sud"), { opacity: 0.22, duration: 1.0 }, 84.81);
-cardIn("pol", 90.11); cardOut("pol", 100.67);
-show("reg-rom", 97.08, 1.0);
-cam(90.11, 10.76, 0.95, 12, 1900, 900);
-cardOut("srcl", 100.67);
-tl.to("#" + $("world"), { filter: "blur(5px) brightness(0.88)", duration: 0.6 }, 100.87); cardIn("tline", 101.49, "z");
-tl.to("." + $("tk"), { opacity: 1, duration: 0.35, stagger: 0.45 }, 101.80); tl.to("#" + $("twin"), { opacity: 1, duration: 0.4 }, 105.55);
+cam(0, 44.24, 1.32, 15, 2529, 954);
+cardIn("loss", 2.10); barTo("l1", 6.16, 70); barTo("l2", 8.74, 48);
+tl.to("#" + $("lsp"), { opacity: 1, duration: 0.4 }, 11.43);
+tl.to("#" + $("lgef"), { opacity: 1, duration: 0.4 }, 16.64); tl.to("#" + $("lg1"), { opacity: 1, duration: 0.3 }, 21.44); tl.to("#" + $("lg2"), { opacity: 1, duration: 0.3 }, 31.91);
+tl.to("#" + $("lkar"), { opacity: 1, duration: 0.4 }, 37.88); cardOut("loss", 44.54);
+tl.to("#" + $("world"), { filter: "brightness(0.9) saturate(0.7)", duration: 1.0 }, 44.24); tl.to("#" + $("world"), { filter: "brightness(1) saturate(1)", duration: 1.0 }, 47.99);
+cardIn("schw", 47.99); cardOut("schw", 51.64);
+cam(51.74, 21.91, 1.05, 12, 1980, 960);
+show("d-rom", 51.98); show("p-rom", 52.09);
+tl.to("#" + $("world"), { filter: "blur(5px) brightness(0.85)", duration: 0.6 }, 53.56); cardIn("quote", 54.26, "z");
+tl.to("#" + $("world"), { filter: "blur(0px) brightness(1)", duration: 0.6 }, 56.23); cardOut("quote", 56.13);
+draw("a-rom", 56.93, 1.6);
+tl.to("#" + $("world"), { filter: "blur(5px) brightness(0.85)", duration: 0.6 }, 60.95); cardIn("quote", 61.66, "z");
+tl.to("#" + $("qtag"), { opacity: 1, duration: 0.4 }, 68.45); cardOut("quote", 73.35); tl.to("#" + $("world"), { filter: "blur(0px) brightness(1)", duration: 0.6 }, 73.35);
+hide("a-rom", 73.65);
+cam(73.65, 13.79, 1.35, 14, 1999, 999);
+show("c-cap", 74.46); show("p-cap", 74.72); cardIn("srcl", 74.99, "l");
+capua(76.53, 80.86);
+tl.to("#" + $("c-cap"), { fill: "#b42a22", duration: 0.6 }, 80.66);
+tl.to("#" + $("w-sud"), { opacity: 0.22, duration: 1.0 }, 81.94);
+cardIn("pol", 87.44); cardOut("pol", 98.65);
+show("reg-rom", 94.54, 1.0);
+cam(87.44, 11.40, 0.95, 12, 1900, 900);
+cardOut("srcl", 98.65);
+tl.to("#" + $("world"), { filter: "blur(5px) brightness(0.88)", duration: 0.6 }, 98.85); cardIn("tline", 99.45, "z");
+tl.to("." + $("tk"), { opacity: 1, duration: 0.35, stagger: 0.45 }, 99.76); tl.to("#" + $("twin"), { opacity: 1, duration: 0.4 }, 103.40);
 
 cardIn("chap", 0.15, "u"); cardOut("chap", 3.30);
 
