@@ -509,8 +509,8 @@ def s_schluss():
     c = Ctx(7); p = "schluss-"; PL = AT.PL
     ex_atlas = (AT.place_dot(p + "d-kon", "konstantinopel", 14, INK)
                 + f'<circle id="{p}k-ring" cx="{PL["konstantinopel"][0]}" cy="{PL["konstantinopel"][1]}" r="80" pathLength="100" fill="none" stroke="{RED}" stroke-width="10" stroke-dasharray="100 200" stroke-dashoffset="100" opacity="0"/>'
-                + pill(p + "p-kon", PL["konstantinopel"][0], PL["konstantinopel"][1] + 140, "Konstantinopel · 1453", INK, 48))
-    atlas_layer = AT.world_div(p + "t", atlas_svg(p + "t", ex_atlas)).replace('class="stage"', f'class="stage" id="{p}teaser" style="opacity:0"')
+                + pill(p + "p-kon", PL["konstantinopel"][0] + 40, PL["konstantinopel"][1] + 150, "Konstantinopel · 1453", INK, 48, anchor="end"))
+    atlas_layer = AT.world_div(p + "t", atlas_svg(p + "t", ex_atlas)).replace('class="stage"', f'class="stage" id="{p}teaser" style="opacity:0;background:#d9c9a3"')
     chips = "".join(f'<div id="{p}m{i}" style="opacity:0;font-size:44px;font-weight:900;margin-top:10px">{i}. {t}</div>' for i, t in [(1, "Mitte gibt nach"), (2, "Flanken schwenken ein"), (3, "Reiterei schließt den Ring")])
     end = f"""<div id="{p}end" style="position:absolute;inset:0;opacity:0;background:#eadbb6 url(assets/pergament.jpg) center/cover" data-layout-ignore>
   <div id="{p}endttl" style="position:absolute;left:0;right:0;top:110px;text-align:center;color:#3a2814">
@@ -539,8 +539,9 @@ ringPulse({c.T(3, 0.5):.2f}); pulse("merk", {c.T(3, 0.2):.2f}, 1.03); cardOut("m
 // Teaser
 gsap.set(TW, {{ transformOrigin: "50% 50%", scale: 0.66, rotationX: 8, x: -(1500 - 1700) * 0.66, y: -(1000 - 1100) * 0.66 }});
 tl.to("#" + $("teaser"), {{ opacity: 1, duration: 0.8 }}, {c.T(4) - 0.4:.2f});
+tl.to(W, {{ opacity: 0, duration: 0.3 }}, {c.T(4) + 0.4:.2f});
 tl.to("#" + $("yv"), {{ opacity: 0, duration: 0.2, yoyo: true, repeat: 1 }}, {c.T(4, 0.5):.2f}); setText("yv", {c.T(4, 0.5) + 0.2:.2f}, "1453"); setText("yk", {c.T(4, 0.5) + 0.2:.2f}, "Folge 2");
-tl.to(TW, {{ scale: 1.3, rotationX: 14, x: -({tz[0]:.0f} - 1700) * 1.3, y: -({tz[1]:.0f} - 1100) * 1.3, duration: {max(3.0, c.E(5) - c.T(4)):.2f}, ease: "power2.inOut" }}, {c.T(4):.2f});
+tl.to(TW, {{ scale: 1.3, rotationX: 14, x: -({min(tz[0], 3400 - 960 / 1.3 - 40):.0f} - 1700) * 1.3, y: -({tz[1]:.0f} - 1100) * 1.3, duration: {max(3.0, c.E(5) - c.T(4)):.2f}, ease: "power2.inOut" }}, {c.T(4):.2f});
 show("d-kon", {c.T(4, 0.6):.2f}); show("p-kon", {c.T(4, 0.7):.2f}); cardIn("f2", {c.T(4, 0.5):.2f}, "u");
 tl.to("#" + $("k-ring"), {{ opacity: 1, duration: 0.01 }}, {c.T(5, 0.3):.2f}); tl.to("#" + $("k-ring"), {{ strokeDashoffset: 0, duration: 1.4, ease: "power2.inOut" }}, {c.T(5, 0.3):.2f});
 tl.to(TW, {{ scale: 1.36, duration: {c.dur - c.E(5):.2f}, ease: "none" }}, {c.E(5):.2f});
