@@ -106,7 +106,7 @@ def s_hook():
     c = Ctx(0); p = "hook-"
     hudh = (text_card(p, "title", "cc", '<div style="font-size:34px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;opacity:.75">Imperien &amp; Karten · Folge 1</div>'
                       '<div style="font-size:120px;font-weight:900;letter-spacing:-0.02em;line-height:1.05">Cannae</div><div class="h2" style="font-size:52px">216 v. Chr.</div><div class="bar" style="margin-top:16px"></div>',
-                      "transform:translate(-50%,-50%)")
+                      "left:800px")
             + num_card(p, "cmp", "Zwei Heere", [(BLUE, "Rom: das größte Heer seiner Zeit"), (RED, "Karthago: weniger Fußsoldaten")], "Polybios 3,107; 3,113–114")
             + text_card(p, "q", "tc", '<div class="h1">Kleiner schließt größer ein?</div><div class="bar"></div>', "transform:translateX(-50%)")
             + src_line(p, "srcl", "Aufstellung nach Polybios 3,113–116 · Lage und Ausrichtung schematisch"))
@@ -127,8 +127,8 @@ cam({b3:.2f}, {c.T(4) - b3:.2f}, 0.96, 22, 1390, 900);
 cardIn("q", {c.T(4):.2f}, "u"); ringPulse({c.T(4, 0.4):.2f}); cardOut("q", {c.E(4) + 0.2:.2f});
 cardIn("srcl", {b3 + 3.4:.2f}, "l"); cardOut("srcl", {c.T(5):.2f});
 cam({c.T(4):.2f}, {c.dur - c.T(4):.2f}, 0.84, 16, 1395, 880);
-tl.to("#" + $("world"), {{ filter: "blur(5px) brightness(0.9)", duration: 0.6 }}, {c.T(5) - 0.2:.2f}); cardIn("title", {c.T(5):.2f}, "z");
-cardOut("title", {c.T(6, 0.4):.2f}); tl.to("#" + $("world"), {{ filter: "blur(0px) brightness(1)", duration: 0.6 }}, {c.T(6, 0.4):.2f});
+tl.to("#" + $("world"), {{ filter: "brightness(0.85)", duration: 0.6 }}, {c.T(5) - 0.2:.2f}); cardIn("title", {c.T(5):.2f}, "z");
+cardOut("title", {c.T(6, 0.4):.2f}); tl.to("#" + $("world"), {{ filter: "brightness(1)", duration: 0.6 }}, {c.T(6, 0.4):.2f});
 tl.to("#" + $("yv"), {{ opacity: 0, duration: 0.25, yoyo: true, repeat: 1 }}, {c.T(6, 0.3):.2f}); setText("yv", {c.T(6, 0.3) + 0.25:.2f}, "218 v. Chr."); setText("yk", {c.T(6, 0.3) + 0.25:.2f}, "zurück nach");
 """
     scene("hook", c, body, js)
@@ -481,13 +481,13 @@ tl.to("#" + $("lgef"), {{ opacity: 1, duration: 0.4 }}, {c.T(3):.2f}); tl.to("#"
 tl.to("#" + $("lkar"), {{ opacity: 1, duration: 0.4 }}, {c.T(6):.2f}); cardOut("loss", {c.T(7) + 0.3:.2f});
 tl.to("#" + $("world"), {{ filter: "brightness(0.9) saturate(0.7)", duration: 1.0 }}, {c.T(7):.2f}); tl.to("#" + $("world"), {{ filter: "brightness(1) saturate(1)", duration: 1.0 }}, {c.T(8):.2f});
 cardIn("schw", {c.T(8):.2f}); cardOut("schw", {c.E(8) + 0.3:.2f});
-cam({c.T(9):.2f}, {c.T(14) - c.T(9):.2f}, 1.05, 12, 1980, 960);
+cam({c.T(9) - 0.6:.2f}, 1.6, 0.95, 12, 1890, 990, "power2.inOut");
 show("d-rom", {c.T(9, 0.2):.2f}); show("p-rom", {c.T(9, 0.3):.2f});
-tl.to("#" + $("world"), {{ filter: "blur(5px) brightness(0.85)", duration: 0.6 }}, {c.T(10):.2f}); cardIn("quote", {c.T(10, 0.3):.2f}, "z");
-tl.to("#" + $("world"), {{ filter: "blur(0px) brightness(1)", duration: 0.6 }}, {c.T(11) - 0.3:.2f}); cardOut("quote", {c.T(11) - 0.4:.2f});
+tl.to("#" + $("world"), {{ filter: "brightness(0.82)", duration: 0.6 }}, {c.T(10):.2f}); cardIn("quote", {c.T(10, 0.3):.2f}, "z"); hide("p-can", {c.T(10, 0.2):.2f}, 0.3); hide("p-rom", {c.T(10, 0.2):.2f}, 0.3); hide("m-can", {c.T(10, 0.2):.2f}, 0.3); hide("d-rom", {c.T(10, 0.2):.2f}, 0.3);
+tl.to("#" + $("world"), {{ filter: "brightness(1)", duration: 0.6 }}, {c.T(11) - 0.3:.2f}); cardOut("quote", {c.T(11) - 0.4:.2f}); show("p-can", {c.T(11) - 0.3:.2f}); show("p-rom", {c.T(11) - 0.3:.2f}); show("m-can", {c.T(11) - 0.3:.2f}); show("d-rom", {c.T(11) - 0.3:.2f});
 draw("a-rom", {c.T(11, 0.1):.2f}, 1.6);
-tl.to("#" + $("world"), {{ filter: "blur(5px) brightness(0.85)", duration: 0.6 }}, {c.T(12):.2f}); cardIn("quote", {c.T(12, 0.1):.2f}, "z");
-tl.to("#" + $("qtag"), {{ opacity: 1, duration: 0.4 }}, {c.T(13):.2f}); cardOut("quote", {c.T(14) - 0.3:.2f}); tl.to("#" + $("world"), {{ filter: "blur(0px) brightness(1)", duration: 0.6 }}, {c.T(14) - 0.3:.2f});
+tl.to("#" + $("world"), {{ filter: "brightness(0.82)", duration: 0.6 }}, {c.T(12):.2f}); cardIn("quote", {c.T(12, 0.1):.2f}, "z"); hide("p-can", {c.T(12):.2f}, 0.3); hide("p-rom", {c.T(12):.2f}, 0.3); hide("m-can", {c.T(12):.2f}, 0.3); hide("d-rom", {c.T(12):.2f}, 0.3);
+tl.to("#" + $("qtag"), {{ opacity: 1, duration: 0.4 }}, {c.T(13):.2f}); cardOut("quote", {c.T(14) - 0.3:.2f}); show("p-can", {c.T(14) - 0.2:.2f}); show("p-rom", {c.T(14) - 0.2:.2f}); show("m-can", {c.T(14) - 0.2:.2f}); show("d-rom", {c.T(14) - 0.2:.2f}); tl.to("#" + $("world"), {{ filter: "brightness(1)", duration: 0.6 }}, {c.T(14) - 0.3:.2f});
 hide("a-rom", {c.T(14):.2f});
 cam({c.T(14):.2f}, {c.T(17) - c.T(14):.2f}, 1.35, 14, {PL['capua'][0] + 40:.0f}, {PL['capua'][1] - 20:.0f});
 show("c-cap", {c.T(14, 0.3):.2f}); show("p-cap", {c.T(14, 0.4):.2f}); cardIn("srcl", {c.T(14, 0.5):.2f}, "l");
@@ -516,8 +516,9 @@ def s_schluss():
   <div id="{p}endttl" style="position:absolute;left:0;right:0;top:110px;text-align:center;color:#3a2814">
     <div style="font-size:34px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;opacity:.75">Imperien &amp; Karten</div>
     <div style="font-size:84px;font-weight:900">Danke fürs Zuschauen</div><div class="bar" style="width:340px;margin:12px auto 0"></div></div>
-  <div style="position:absolute;left:250px;top:420px;width:720px;height:405px;border:4px solid rgba(58,40,20,.55);border-radius:14px;box-shadow:inset 0 0 0 10px rgba(246,236,210,.5)"></div>
-  <div style="position:absolute;left:1130px;top:470px;width:300px;height:300px;border:4px solid rgba(58,40,20,.55);border-radius:50%;box-shadow:inset 0 0 0 10px rgba(246,236,210,.5)"></div>
+  <div style="position:absolute;left:0;right:0;top:470px;text-align:center;color:#3a2814">
+    <div style="font-size:30px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;opacity:.75">Nächste Folge</div>
+    <div style="font-size:64px;font-weight:900;margin-top:8px">Konstantinopel 1453</div></div>
   <div style="position:absolute;left:64px;bottom:52px;font-size:28px;font-weight:700;color:#3a2814;opacity:.8">Quellen in der Videobeschreibung · Karten schematisch · Stimme KI-generiert</div>
 </div>"""
     hudh = (card(f"{p}merk", "tr", f'<div class="h2">Merksatz</div>{chips}<div class="src">nach Polybios 3,115–116</div>', "width:720px")

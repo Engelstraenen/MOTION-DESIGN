@@ -119,13 +119,13 @@ tl.to("#" + $("lgef"), { opacity: 1, duration: 0.4 }, 16.64); tl.to("#" + $("lg1
 tl.to("#" + $("lkar"), { opacity: 1, duration: 0.4 }, 37.88); cardOut("loss", 44.54);
 tl.to("#" + $("world"), { filter: "brightness(0.9) saturate(0.7)", duration: 1.0 }, 44.24); tl.to("#" + $("world"), { filter: "brightness(1) saturate(1)", duration: 1.0 }, 47.99);
 cardIn("schw", 47.99); cardOut("schw", 51.64);
-cam(51.74, 21.91, 1.05, 12, 1980, 960);
+cam(51.14, 1.6, 0.95, 12, 1890, 990, "power2.inOut");
 show("d-rom", 51.98); show("p-rom", 52.09);
-tl.to("#" + $("world"), { filter: "blur(5px) brightness(0.85)", duration: 0.6 }, 53.56); cardIn("quote", 54.26, "z");
-tl.to("#" + $("world"), { filter: "blur(0px) brightness(1)", duration: 0.6 }, 56.23); cardOut("quote", 56.13);
+tl.to("#" + $("world"), { filter: "brightness(0.82)", duration: 0.6 }, 53.56); cardIn("quote", 54.26, "z"); hide("p-can", 54.03, 0.3); hide("p-rom", 54.03, 0.3); hide("m-can", 54.03, 0.3); hide("d-rom", 54.03, 0.3);
+tl.to("#" + $("world"), { filter: "brightness(1)", duration: 0.6 }, 56.23); cardOut("quote", 56.13); show("p-can", 56.23); show("p-rom", 56.23); show("m-can", 56.23); show("d-rom", 56.23);
 draw("a-rom", 56.93, 1.6);
-tl.to("#" + $("world"), { filter: "blur(5px) brightness(0.85)", duration: 0.6 }, 60.95); cardIn("quote", 61.66, "z");
-tl.to("#" + $("qtag"), { opacity: 1, duration: 0.4 }, 68.45); cardOut("quote", 73.35); tl.to("#" + $("world"), { filter: "blur(0px) brightness(1)", duration: 0.6 }, 73.35);
+tl.to("#" + $("world"), { filter: "brightness(0.82)", duration: 0.6 }, 60.95); cardIn("quote", 61.66, "z"); hide("p-can", 60.95, 0.3); hide("p-rom", 60.95, 0.3); hide("m-can", 60.95, 0.3); hide("d-rom", 60.95, 0.3);
+tl.to("#" + $("qtag"), { opacity: 1, duration: 0.4 }, 68.45); cardOut("quote", 73.35); show("p-can", 73.45); show("p-rom", 73.45); show("m-can", 73.45); show("d-rom", 73.45); tl.to("#" + $("world"), { filter: "brightness(1)", duration: 0.6 }, 73.35);
 hide("a-rom", 73.65);
 cam(73.65, 13.79, 1.35, 14, 1999, 999);
 show("c-cap", 74.46); show("p-cap", 74.72); cardIn("srcl", 74.99, "l");
