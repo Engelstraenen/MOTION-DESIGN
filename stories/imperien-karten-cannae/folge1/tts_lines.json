@@ -1,0 +1,818 @@
+[
+ {
+  "id": "c0s0",
+  "chapter": 0,
+  "text": "Sommer 216 v. Chr. Bei Cannae in Süditalien stehen sich zwei Heere gegenüber.",
+  "spoken": "Sommer zweihundertsechzehn vor Christus. Bei Kannä in Süditalien stehen sich zwei Heere gegenüber."
+ },
+ {
+  "id": "c0s1",
+  "chapter": 0,
+  "text": "Rom hat das größte Heer aufgestellt, das es bis dahin kannte.",
+  "spoken": "Rom hat das größte Heer aufgestellt, das es bis dahin kannte."
+ },
+ {
+  "id": "c0s2",
+  "chapter": 0,
+  "text": "Hannibal, der Feldherr Karthagos, hat deutlich weniger Fußsoldaten.",
+  "spoken": "Hannibal, der Feldherr Karthagos, hat deutlich weniger Fußsoldaten."
+ },
+ {
+  "id": "c0s3",
+  "chapter": 0,
+  "text": "Und doch ist am Ende das römische Heer eingeschlossen – von vorn, von den Seiten und von hinten.",
+  "spoken": "Und doch ist am Ende das römische Heer eingeschlossen – von vorn, von den Seiten und von hinten."
+ },
+ {
+  "id": "c0s4",
+  "chapter": 0,
+  "text": "Wie konnte ein kleineres Heer ein größeres umfassen?",
+  "spoken": "Wie konnte ein kleineres Heer ein größeres umfassen?"
+ },
+ {
+  "id": "c0s5",
+  "chapter": 0,
+  "text": "Die Antwort ist eine einzige Bewegung auf der Karte: die Zange von Cannae.",
+  "spoken": "Die Antwort ist eine einzige Bewegung auf der Karte: die Zange von Kannä."
+ },
+ {
+  "id": "c0s6",
+  "chapter": 0,
+  "text": "Um sie zu verstehen, gehen wir zwei Jahre zurück.",
+  "spoken": "Um sie zu verstehen, gehen wir zwei Jahre zurück."
+ },
+ {
+  "id": "c1s0",
+  "chapter": 1,
+  "text": "Im dritten Jahrhundert vor Christus ringen zwei Mächte um das westliche Mittelmeer.",
+  "spoken": "Im dritten Jahrhundert vor Christus ringen zwei Mächte um das westliche Mittelmeer."
+ },
+ {
+  "id": "c1s1",
+  "chapter": 1,
+  "text": "Auf der einen Seite Rom, das seine Macht über große Teile Italiens ausgedehnt hat.",
+  "spoken": "Auf der einen Seite Rom, das seine Macht über große Teile Italiens ausgedehnt hat."
+ },
+ {
+  "id": "c1s2",
+  "chapter": 1,
+  "text": "Auf der anderen Seite Karthago, eine Handelsstadt an der Küste Nordafrikas, im heutigen Tunesien.",
+  "spoken": "Auf der anderen Seite Karthago, eine Handelsstadt an der Küste Nordafrikas, im heutigen Tunesien."
+ },
+ {
+  "id": "c1s3",
+  "chapter": 1,
+  "text": "Auf unserer Karte steht Blau für Rom und Rot für Karthago – so bleibt es die ganze Folge über.",
+  "spoken": "Auf unserer Karte steht Blau für Rom und Rot für Karthago – so bleibt es die ganze Folge über."
+ },
+ {
+  "id": "c1s4",
+  "chapter": 1,
+  "text": "Die Flächen sind vereinfacht: Sie zeigen ungefähre Machtbereiche, keine genauen Grenzen.",
+  "spoken": "Die Flächen sind vereinfacht: Sie zeigen ungefähre Machtbereiche, keine genauen Grenzen."
+ },
+ {
+  "id": "c1s5",
+  "chapter": 1,
+  "text": "Karthago hat auch in Spanien Fuß gefasst.",
+  "spoken": "Karthago hat auch in Spanien Fuß gefasst."
+ },
+ {
+  "id": "c1s6",
+  "chapter": 1,
+  "text": "Von dort, von Neukarthago, dem heutigen Cartagena, bricht Hannibal im Jahr 218 v. Chr. auf.",
+  "spoken": "Von dort, von Neukarthago, dem heutigen Kartahena, bricht Hannibal im Jahr zweihundertachtzehn vor Christus auf."
+ },
+ {
+  "id": "c1s7",
+  "chapter": 1,
+  "text": "Er will den Krieg nach Italien tragen – mitten in Roms Machtbereich.",
+  "spoken": "Er will den Krieg nach Italien tragen – mitten in Roms Machtbereich."
+ },
+ {
+  "id": "c1s8",
+  "chapter": 1,
+  "text": "Es ist der Beginn des Zweiten Punischen Krieges.",
+  "spoken": "Es ist der Beginn des Zweiten Punischen Krieges."
+ },
+ {
+  "id": "c1s9",
+  "chapter": 1,
+  "text": "Bevor wir Hannibal folgen, eine wichtige Frage: Woher wissen wir das alles?",
+  "spoken": "Bevor wir Hannibal folgen, eine wichtige Frage: Woher wissen wir das alles?"
+ },
+ {
+  "id": "c1s10",
+  "chapter": 1,
+  "text": "Fast alles, was wir über Cannae wissen, stammt von zwei antiken Autoren.",
+  "spoken": "Fast alles, was wir über Kannä wissen, stammt von zwei antiken Autoren."
+ },
+ {
+  "id": "c1s11",
+  "chapter": 1,
+  "text": "Der eine ist Polybios, ein griechischer Geschichtsschreiber.",
+  "spoken": "Der eine ist Polübios, ein griechischer Geschichtsschreiber."
+ },
+ {
+  "id": "c1s12",
+  "chapter": 1,
+  "text": "Er stand dem Kreis um die römische Familie der Scipionen nahe.",
+  "spoken": "Er stand dem Kreis um die römische Familie der Szipionen nahe."
+ },
+ {
+  "id": "c1s13",
+  "chapter": 1,
+  "text": "Für seine Zahlen stützt er sich teils auf eine Inschrift Hannibals – dazu gleich mehr.",
+  "spoken": "Für seine Zahlen stützt er sich teils auf eine Inschrift Hannibals – dazu gleich mehr."
+ },
+ {
+  "id": "c1s14",
+  "chapter": 1,
+  "text": "Der andere ist Livius, ein römischer Geschichtsschreiber, der mit großem zeitlichem Abstand und aus römischer Sicht schrieb.",
+  "spoken": "Der andere ist Livius, ein römischer Geschichtsschreiber, der mit großem zeitlichem Abstand und aus römischer Sicht schrieb."
+ },
+ {
+  "id": "c1s15",
+  "chapter": 1,
+  "text": "Wenn er sich nicht sicher ist, nennt Livius oft mehrere Überlieferungen nebeneinander.",
+  "spoken": "Wenn er sich nicht sicher ist, nennt Livius oft mehrere Überlieferungen nebeneinander."
+ },
+ {
+  "id": "c1s16",
+  "chapter": 1,
+  "text": "Beide berichten aus ihrer eigenen Perspektive – und bei manchen Zahlen widersprechen sie sich.",
+  "spoken": "Beide berichten aus ihrer eigenen Perspektive – und bei manchen Zahlen widersprechen sie sich."
+ },
+ {
+  "id": "c1s17",
+  "chapter": 1,
+  "text": "Darum zeigen wir umstrittene Zahlen in diesem Video als Spanne – und sagen dazu, von wem sie stammen.",
+  "spoken": "Darum zeigen wir umstrittene Zahlen in diesem Video als Spanne – und sagen dazu, von wem sie stammen."
+ },
+ {
+  "id": "c1s18",
+  "chapter": 1,
+  "text": "Wir erzählen also, was überliefert ist – und sagen dazu, wer es überliefert.",
+  "spoken": "Wir erzählen also, was überliefert ist – und sagen dazu, wer es überliefert."
+ },
+ {
+  "id": "c1s19",
+  "chapter": 1,
+  "text": "Zurück nach Spanien, ins Jahr 218 v. Chr.",
+  "spoken": "Zurück nach Spanien, ins Jahr zweihundertachtzehn vor Christus."
+ },
+ {
+  "id": "c1s20",
+  "chapter": 1,
+  "text": "Zwischen Hannibal und Italien liegen Hunderte Kilometer, die Rhone – und die Alpen.",
+  "spoken": "Zwischen Hannibal und Italien liegen Hunderte Kilometer, die Rhone – und die Alpen."
+ },
+ {
+  "id": "c2s0",
+  "chapter": 2,
+  "text": "Laut Polybios dauert der ganze Marsch von Neukarthago bis nach Italien rund fünf Monate.",
+  "spoken": "Laut Polübios dauert der ganze Marsch von Neukarthago bis nach Italien rund fünf Monate."
+ },
+ {
+  "id": "c2s1",
+  "chapter": 2,
+  "text": "Für die Überquerung der Alpen selbst braucht das Heer fünfzehn Tage.",
+  "spoken": "Für die Überquerung der Alpen selbst braucht das Heer fünfzehn Tage."
+ },
+ {
+  "id": "c2s2",
+  "chapter": 2,
+  "text": "Auf der Karte ist das ein langer roter Pfeil: von Neukarthago an der spanischen Küste nach Norden, über die Rhone und dann nach Osten in die Alpen.",
+  "spoken": "Auf der Karte ist das ein langer roter Pfeil: von Neukarthago an der spanischen Küste nach Norden, über die Rhone und dann nach Osten in die Alpen."
+ },
+ {
+  "id": "c2s3",
+  "chapter": 2,
+  "text": "Der Preis ist hoch.",
+  "spoken": "Der Preis ist hoch."
+ },
+ {
+  "id": "c2s4",
+  "chapter": 2,
+  "text": "Nach Polybios zieht Hannibal von der Rhone aus mit etwa 38.000 Fußsoldaten und mehr als 8.000 Reitern los.",
+  "spoken": "Nach Polübios zieht Hannibal von der Rhone aus mit etwa achtunddreißigtausend Fußsoldaten und mehr als achttausend Reitern los."
+ },
+ {
+  "id": "c2s5",
+  "chapter": 2,
+  "text": "In Italien kommen, wieder nach Polybios, noch 12.000 Afrikaner und 8.000 Iberer zu Fuß an – und höchstens 6.000 Reiter.",
+  "spoken": "In Italien kommen, wieder nach Polübios, noch zwölftausend Afrikaner und achttausend Iberer zu Fuß an – und höchstens sechstausend Reiter."
+ },
+ {
+  "id": "c2s6",
+  "chapter": 2,
+  "text": "Damit hat Hannibal nach Polybios auf dem Weg über die Alpen etwa die Hälfte seines Heeres verloren.",
+  "spoken": "Damit hat Hannibal nach Polübios auf dem Weg über die Alpen etwa die Hälfte seines Heeres verloren."
+ },
+ {
+  "id": "c2s7",
+  "chapter": 2,
+  "text": "Rechnen wir nach: Von rund 46.000 Mann an der Rhone bleiben höchstens 26.000 in Italien.",
+  "spoken": "Rechnen wir nach: Von rund sechsundvierzigtausend Mann an der Rhone bleiben höchstens sechsundzwanzigtausend in Italien."
+ },
+ {
+  "id": "c2s8",
+  "chapter": 2,
+  "text": "Polybios beruft sich dabei auf eine Inschrift, die Hannibal selbst am Kap Lacinium in Süditalien anbringen ließ.",
+  "spoken": "Polübios beruft sich dabei auf eine Inschrift, die Hannibal selbst am Kap Lazinium in Süditalien anbringen ließ."
+ },
+ {
+  "id": "c2s9",
+  "chapter": 2,
+  "text": "Livius dagegen schreibt, seine Quellen seien sich völlig uneinig: Die Angaben reichen von 20.000 bis 100.000 Fußsoldaten bei der Ankunft.",
+  "spoken": "Livius dagegen schreibt, seine Quellen seien sich völlig uneinig: Die Angaben reichen von zwanzigtausend bis hunderttausend Fußsoldaten bei der Ankunft."
+ },
+ {
+  "id": "c2s10",
+  "chapter": 2,
+  "text": "Auch hier gilt also: Zahlen mit Vorsicht lesen.",
+  "spoken": "Auch hier gilt also: Zahlen mit Vorsicht lesen."
+ },
+ {
+  "id": "c2s11",
+  "chapter": 2,
+  "text": "Nach beiden Berichten steht Hannibal nun mit einem geschwächten Heer in Norditalien – aber er steht in Italien.",
+  "spoken": "Nach beiden Berichten steht Hannibal nun mit einem geschwächten Heer in Norditalien – aber er steht in Italien."
+ },
+ {
+  "id": "c3s0",
+  "chapter": 3,
+  "text": "Wir springen nach Norditalien.",
+  "spoken": "Wir springen nach Norditalien."
+ },
+ {
+  "id": "c3s1",
+  "chapter": 3,
+  "text": "Ende 218 v. Chr. kommt es am Fluss Trebia zur ersten großen Schlacht in Italien.",
+  "spoken": "Ende zweihundertachtzehn vor Christus kommt es am Fluss Trebia zur ersten großen Schlacht in Italien."
+ },
+ {
+  "id": "c3s2",
+  "chapter": 3,
+  "text": "Die Römer verlieren.",
+  "spoken": "Die Römer verlieren."
+ },
+ {
+  "id": "c3s3",
+  "chapter": 3,
+  "text": "Im Jahr 217 v. Chr. gerät ein römisches Heer am Trasimenischen See in einen Hinterhalt.",
+  "spoken": "Im Jahr zweihundertsiebzehn vor Christus gerät ein römisches Heer am Trasimenischen See in einen Hinterhalt."
+ },
+ {
+  "id": "c3s4",
+  "chapter": 3,
+  "text": "Nach Polybios fallen dort etwa 15.000 Römer.",
+  "spoken": "Nach Polübios fallen dort etwa fünfzehntausend Römer."
+ },
+ {
+  "id": "c3s5",
+  "chapter": 3,
+  "text": "Für Rom ist das ein Schock: Hannibal steht in Italien, und zwei römische Heere sind geschlagen.",
+  "spoken": "Für Rom ist das ein Schock: Hannibal steht in Italien, und zwei römische Heere sind geschlagen."
+ },
+ {
+  "id": "c3s6",
+  "chapter": 3,
+  "text": "Zwei schwere Niederlagen in kurzer Zeit.",
+  "spoken": "Zwei schwere Niederlagen in kurzer Zeit."
+ },
+ {
+  "id": "c3s7",
+  "chapter": 3,
+  "text": "Rom ändert seine Taktik.",
+  "spoken": "Rom ändert seine Taktik."
+ },
+ {
+  "id": "c3s8",
+  "chapter": 3,
+  "text": "Unter Quintus Fabius Maximus vermeiden die Römer offene Schlachten und versuchen, Hannibal hinzuhalten.",
+  "spoken": "Unter Quintus Fabius Maximus vermeiden die Römer offene Schlachten und versuchen, Hannibal hinzuhalten."
+ },
+ {
+  "id": "c3s9",
+  "chapter": 3,
+  "text": "Die Idee dahinter: Hannibal ist weit weg von zu Hause. Wer ihm keine Schlacht liefert, nimmt ihm die Gelegenheit zu weiteren Siegen.",
+  "spoken": "Die Idee dahinter: Hannibal ist weit weg von zu Hause. Wer ihm keine Schlacht liefert, nimmt ihm die Gelegenheit zu weiteren Siegen."
+ },
+ {
+  "id": "c3s10",
+  "chapter": 3,
+  "text": "Doch im Jahr 216 v. Chr. will Rom die Entscheidung.",
+  "spoken": "Doch im Jahr zweihundertsechzehn vor Christus will Rom die Entscheidung."
+ },
+ {
+  "id": "c3s11",
+  "chapter": 3,
+  "text": "Rom beschließt, acht Legionen ins Feld zu schicken – etwas, das die Römer nach Polybios nie zuvor getan hatten.",
+  "spoken": "Rom beschließt, acht Legionen ins Feld zu schicken – etwas, das die Römer nach Polübios nie zuvor getan hatten."
+ },
+ {
+  "id": "c3s12",
+  "chapter": 3,
+  "text": "Das Heer, das Rom nach Apulien schickt, ist größer als alles, was es bis dahin aufgeboten hatte.",
+  "spoken": "Das Heer, das Rom nach Apulien schickt, ist größer als alles, was es bis dahin aufgeboten hatte."
+ },
+ {
+  "id": "c3s13",
+  "chapter": 3,
+  "text": "Dazu kommen die Truppen der italischen Bundesgenossen.",
+  "spoken": "Dazu kommen die Truppen der italischen Bundesgenossen."
+ },
+ {
+  "id": "c3s14",
+  "chapter": 3,
+  "text": "Geführt wird das Heer von den beiden Konsuln dieses Jahres: Lucius Aemilius Paullus und Gaius Terentius Varro.",
+  "spoken": "Geführt wird das Heer von den beiden Konsuln dieses Jahres: Lucius Ämilius Paullus und Gajus Terenzius Warro."
+ },
+ {
+  "id": "c3s15",
+  "chapter": 3,
+  "text": "Die beiden wechseln sich, so berichtet Polybios, täglich im Oberbefehl ab.",
+  "spoken": "Die beiden wechseln sich, so berichtet Polübios, täglich im Oberbefehl ab."
+ },
+ {
+  "id": "c3s16",
+  "chapter": 3,
+  "text": "Hannibal hat sich inzwischen in Apulien festgesetzt – bei dem kleinen Ort Cannae, an dem Vorräte lagerten.",
+  "spoken": "Hannibal hat sich inzwischen in Apulien festgesetzt – bei dem kleinen Ort Kannä, an dem Vorräte lagerten."
+ },
+ {
+  "id": "c3s17",
+  "chapter": 3,
+  "text": "Dort, am Fluss Aufidus, treffen die Heere aufeinander.",
+  "spoken": "Dort, am Fluss Aufidus, treffen die Heere aufeinander."
+ },
+ {
+  "id": "c4s0",
+  "chapter": 4,
+  "text": "Cannae, im Sommer 216 v. Chr. – nach dem römischen Kalender am 2. August.",
+  "spoken": "Kannä, im Sommer zweihundertsechzehn vor Christus – nach dem römischen Kalender am zweiten August."
+ },
+ {
+  "id": "c4s1",
+  "chapter": 4,
+  "text": "Wo genau das Schlachtfeld lag, ist bis heute umstritten.",
+  "spoken": "Wo genau das Schlachtfeld lag, ist bis heute umstritten."
+ },
+ {
+  "id": "c4s2",
+  "chapter": 4,
+  "text": "Überliefert ist: am Fluss Aufidus, dem heutigen Ofanto, in Apulien.",
+  "spoken": "Überliefert ist: am Fluss Aufidus, dem heutigen Ofanto, in Apulien."
+ },
+ {
+  "id": "c4s3",
+  "chapter": 4,
+  "text": "Das römische Heer zählt geschätzt rund 80.000 Mann – nach manchen Quellen bis etwa 87.000.",
+  "spoken": "Das römische Heer zählt geschätzt rund achtzigtausend Mann – nach manchen Quellen bis etwa siebenundachtzigtausend."
+ },
+ {
+  "id": "c4s4",
+  "chapter": 4,
+  "text": "Dazu kommen nach Polybios etwas mehr als 6.000 Reiter.",
+  "spoken": "Dazu kommen nach Polübios etwas mehr als sechstausend Reiter."
+ },
+ {
+  "id": "c4s5",
+  "chapter": 4,
+  "text": "Hannibal hat nach beiden antiken Hauptquellen rund 40.000 Fußsoldaten und etwa 10.000 Reiter.",
+  "spoken": "Hannibal hat nach beiden antiken Hauptquellen rund vierzigtausend Fußsoldaten und etwa zehntausend Reiter."
+ },
+ {
+  "id": "c4s6",
+  "chapter": 4,
+  "text": "Auf unseren Balken: Blau für Rom, Rot für Karthago – und darunter jeweils die Quelle.",
+  "spoken": "Auf unseren Balken: Blau für Rom, Rot für Karthago – und darunter jeweils die Quelle."
+ },
+ {
+  "id": "c4s7",
+  "chapter": 4,
+  "text": "Weniger Fußvolk also – aber mehr Reiterei.",
+  "spoken": "Weniger Fußvolk also – aber mehr Reiterei."
+ },
+ {
+  "id": "c4s8",
+  "chapter": 4,
+  "text": "Rom setzt auf Masse und Tiefe.",
+  "spoken": "Rom setzt auf Masse und Tiefe."
+ },
+ {
+  "id": "c4s9",
+  "chapter": 4,
+  "text": "Die römische Infanterie steht in der Mitte, enger und tiefer gestaffelt als sonst.",
+  "spoken": "Die römische Infanterie steht in der Mitte, enger und tiefer gestaffelt als sonst."
+ },
+ {
+  "id": "c4s10",
+  "chapter": 4,
+  "text": "Auf dem rechten Flügel, am Fluss, stehen die römischen Reiter, auf dem linken die Reiter der Bundesgenossen.",
+  "spoken": "Auf dem rechten Flügel, am Fluss, stehen die römischen Reiter, auf dem linken die Reiter der Bundesgenossen."
+ },
+ {
+  "id": "c4s11",
+  "chapter": 4,
+  "text": "Hannibal stellt sein Heer anders auf.",
+  "spoken": "Hannibal stellt sein Heer anders auf."
+ },
+ {
+  "id": "c4s12",
+  "chapter": 4,
+  "text": "In die Mitte setzt er Kelten und Spanier – und lässt diese Linie nach vorn wölben, wie einen Halbmond.",
+  "spoken": "In die Mitte setzt er Kelten und Spanier – und lässt diese Linie nach vorn wölben, wie einen Halbmond."
+ },
+ {
+  "id": "c4s13",
+  "chapter": 4,
+  "text": "Die Mitte steht damit näher am Gegner als der Rest der Linie.",
+  "spoken": "Die Mitte steht damit näher am Gegner als der Rest der Linie."
+ },
+ {
+  "id": "c4s14",
+  "chapter": 4,
+  "text": "Seine afrikanischen Fußsoldaten stehen links und rechts davon, etwas zurückgesetzt.",
+  "spoken": "Seine afrikanischen Fußsoldaten stehen links und rechts davon, etwas zurückgesetzt."
+ },
+ {
+  "id": "c4s15",
+  "chapter": 4,
+  "text": "Auf den Flügeln: die Reiterei. Am Fluss die schwere Reiterei unter Hasdrubal, auf der anderen Seite die numidischen Reiter.",
+  "spoken": "Auf den Flügeln: die Reiterei. Am Fluss die schwere Reiterei unter Hasdrubal, auf der anderen Seite die numidischen Reiter."
+ },
+ {
+  "id": "c4s16",
+  "chapter": 4,
+  "text": "Und wohin blickten die Heere?",
+  "spoken": "Und wohin blickten die Heere?"
+ },
+ {
+  "id": "c4s17",
+  "chapter": 4,
+  "text": "Polybios schreibt, die Römer hätten nach Süden geblickt. Livius schreibt das Gegenteil.",
+  "spoken": "Polübios schreibt, die Römer hätten nach Süden geblickt. Livius schreibt das Gegenteil."
+ },
+ {
+  "id": "c4s18",
+  "chapter": 4,
+  "text": "Wir legen uns hier nicht fest. Unsere Karte zeigt die Aufstellung schematisch.",
+  "spoken": "Wir legen uns hier nicht fest. Unsere Karte zeigt die Aufstellung schematisch."
+ },
+ {
+  "id": "c4s19",
+  "chapter": 4,
+  "text": "Livius berichtet außerdem von einem Wind, dem Vulturnus, der den Römern Staub ins Gesicht geblasen habe.",
+  "spoken": "Livius berichtet außerdem von einem Wind, dem Wulturnus, der den Römern Staub ins Gesicht geblasen habe."
+ },
+ {
+  "id": "c4s20",
+  "chapter": 4,
+  "text": "Fassen wir zusammen: Rom hat mehr Fußsoldaten und eine tiefe Mitte. Hannibal hat mehr Reiter, eine vorgewölbte Mitte und starke Flanken.",
+  "spoken": "Fassen wir zusammen: Rom hat mehr Fußsoldaten und eine tiefe Mitte. Hannibal hat mehr Reiter, eine vorgewölbte Mitte und starke Flanken."
+ },
+ {
+  "id": "c4s21",
+  "chapter": 4,
+  "text": "Mehr Soldaten, eine tiefe Mitte – auf dem Papier spricht vieles für Rom.",
+  "spoken": "Mehr Soldaten, eine tiefe Mitte – auf dem Papier spricht vieles für Rom."
+ },
+ {
+  "id": "c4s22",
+  "chapter": 4,
+  "text": "Doch gerade diese Tiefe wird an diesem Tag zum Problem.",
+  "spoken": "Doch gerade diese Tiefe wird an diesem Tag zum Problem."
+ },
+ {
+  "id": "c5s0",
+  "chapter": 5,
+  "text": "Jetzt kommt die Bewegung, um die es in dieser Folge geht. Wir gehen sie Schritt für Schritt durch, in vier Phasen.",
+  "spoken": "Jetzt kommt die Bewegung, um die es in dieser Folge geht. Wir gehen sie Schritt für Schritt durch, in vier Phasen."
+ },
+ {
+  "id": "c5s1",
+  "chapter": 5,
+  "text": "Die Schlacht beginnt mit den leichten Truppen: Plänkler auf beiden Seiten eröffnen den Kampf.",
+  "spoken": "Die Schlacht beginnt mit den leichten Truppen: Plänkler auf beiden Seiten eröffnen den Kampf."
+ },
+ {
+  "id": "c5s2",
+  "chapter": 5,
+  "text": "Phase eins: der Fluss.",
+  "spoken": "Phase eins: der Fluss."
+ },
+ {
+  "id": "c5s3",
+  "chapter": 5,
+  "text": "Am Aufidus prallen die Reitereien aufeinander.",
+  "spoken": "Am Aufidus prallen die Reitereien aufeinander."
+ },
+ {
+  "id": "c5s4",
+  "chapter": 5,
+  "text": "Auf dem engen Raum zwischen Fluss und Infanterie setzt sich Hasdrubals Reiterei durch – die römischen Reiter werden zurückgedrängt.",
+  "spoken": "Auf dem engen Raum zwischen Fluss und Infanterie setzt sich Hasdrubals Reiterei durch – die römischen Reiter werden zurückgedrängt."
+ },
+ {
+  "id": "c5s5",
+  "chapter": 5,
+  "text": "Damit fehlt den Römern auf dieser Seite der Schutz ihrer Flanke.",
+  "spoken": "Damit fehlt den Römern auf dieser Seite der Schutz ihrer Flanke."
+ },
+ {
+  "id": "c5s6",
+  "chapter": 5,
+  "text": "Phase zwei: die Mitte.",
+  "spoken": "Phase zwei: die Mitte."
+ },
+ {
+  "id": "c5s7",
+  "chapter": 5,
+  "text": "Die römische Infanterie rückt vor und trifft auf den vorgewölbten Halbmond aus Kelten und Spaniern.",
+  "spoken": "Die römische Infanterie rückt vor und trifft auf den vorgewölbten Halbmond aus Kelten und Spaniern."
+ },
+ {
+  "id": "c5s8",
+  "chapter": 5,
+  "text": "Unter dem Druck der Römer weicht die Mitte zurück.",
+  "spoken": "Unter dem Druck der Römer weicht die Mitte zurück."
+ },
+ {
+  "id": "c5s9",
+  "chapter": 5,
+  "text": "Die Wölbung wird flach – und biegt sich schließlich nach hinten.",
+  "spoken": "Die Wölbung wird flach – und biegt sich schließlich nach hinten."
+ },
+ {
+  "id": "c5s10",
+  "chapter": 5,
+  "text": "Was eben noch ein Bogen nach vorn war, ist jetzt ein Bogen nach hinten – wie eine Tasche.",
+  "spoken": "Was eben noch ein Bogen nach vorn war, ist jetzt ein Bogen nach hinten – wie eine Tasche."
+ },
+ {
+  "id": "c5s11",
+  "chapter": 5,
+  "text": "Die Römer drängen nach, immer tiefer hinein – genau dorthin, wo Hannibal sie haben wollte.",
+  "spoken": "Die Römer drängen nach, immer tiefer hinein – genau dorthin, wo Hannibal sie haben wollte."
+ },
+ {
+  "id": "c5s12",
+  "chapter": 5,
+  "text": "Phase drei: die Flanken.",
+  "spoken": "Phase drei: die Flanken."
+ },
+ {
+  "id": "c5s13",
+  "chapter": 5,
+  "text": "Jetzt stehen die afrikanischen Fußsoldaten links und rechts neben den vorrückenden Römern.",
+  "spoken": "Jetzt stehen die afrikanischen Fußsoldaten links und rechts neben den vorrückenden Römern."
+ },
+ {
+  "id": "c5s14",
+  "chapter": 5,
+  "text": "Die Römer, die nach vorn drängen, haben die Afrikaner nicht mehr vor sich, sondern neben sich.",
+  "spoken": "Die Römer, die nach vorn drängen, haben die Afrikaner nicht mehr vor sich, sondern neben sich."
+ },
+ {
+  "id": "c5s15",
+  "chapter": 5,
+  "text": "Sie schwenken ein und greifen die Römer von beiden Seiten an.",
+  "spoken": "Sie schwenken ein und greifen die Römer von beiden Seiten an."
+ },
+ {
+  "id": "c5s16",
+  "chapter": 5,
+  "text": "Phase vier: der Rücken.",
+  "spoken": "Phase vier: der Rücken."
+ },
+ {
+  "id": "c5s17",
+  "chapter": 5,
+  "text": "Hasdrubal führt seine Reiterei hinter den römischen Linien hindurch auf die andere Seite des Schlachtfelds.",
+  "spoken": "Hasdrubal führt seine Reiterei hinter den römischen Linien hindurch auf die andere Seite des Schlachtfelds."
+ },
+ {
+  "id": "c5s18",
+  "chapter": 5,
+  "text": "Dort vertreibt er gemeinsam mit den Numidern die Reiter der Bundesgenossen.",
+  "spoken": "Dort vertreibt er gemeinsam mit den Numidern die Reiter der Bundesgenossen."
+ },
+ {
+  "id": "c5s19",
+  "chapter": 5,
+  "text": "Dann wendet er sich gegen den Rücken der römischen Infanterie.",
+  "spoken": "Dann wendet er sich gegen den Rücken der römischen Infanterie."
+ },
+ {
+  "id": "c5s20",
+  "chapter": 5,
+  "text": "Damit ist der Ring geschlossen: vorn Kelten und Spanier, an den Seiten die Afrikaner, hinten die Reiterei.",
+  "spoken": "Damit ist der Ring geschlossen: vorn Kelten und Spanier, an den Seiten die Afrikaner, hinten die Reiterei."
+ },
+ {
+  "id": "c5s21",
+  "chapter": 5,
+  "text": "Schaut auf die Karte: Blau ist jetzt auf allen vier Seiten von Rot umgeben.",
+  "spoken": "Schaut auf die Karte: Blau ist jetzt auf allen vier Seiten von Rot umgeben."
+ },
+ {
+  "id": "c5s22",
+  "chapter": 5,
+  "text": "Das ist die doppelte Umklammerung.",
+  "spoken": "Das ist die doppelte Umklammerung."
+ },
+ {
+  "id": "c5s23",
+  "chapter": 5,
+  "text": "Noch einmal in Kurzform: Die Mitte gibt nach, die Flanken schwenken ein, die Reiterei schließt den Ring.",
+  "spoken": "Noch einmal in Kurzform: Die Mitte gibt nach, die Flanken schwenken ein, die Reiterei schließt den Ring."
+ },
+ {
+  "id": "c5s24",
+  "chapter": 5,
+  "text": "Die tiefe Aufstellung half jetzt vermutlich kaum noch: Viele Soldaten standen eingeschlossen in der Mitte, ohne den Gegner zu erreichen.",
+  "spoken": "Die tiefe Aufstellung half jetzt vermutlich kaum noch: Viele Soldaten standen eingeschlossen in der Mitte, ohne den Gegner zu erreichen."
+ },
+ {
+  "id": "c5s25",
+  "chapter": 5,
+  "text": "Konsul Aemilius Paullus fällt in der Schlacht.",
+  "spoken": "Konsul Ämilius Paullus fällt in der Schlacht."
+ },
+ {
+  "id": "c5s26",
+  "chapter": 5,
+  "text": "Sein Mitkonsul Terentius Varro entkommt nach Venusia.",
+  "spoken": "Sein Mitkonsul Terenzius Warro entkommt nach Wenusia."
+ },
+ {
+  "id": "c6s0",
+  "chapter": 6,
+  "text": "Wie viele Menschen bei Cannae starben, lässt sich nicht genau sagen.",
+  "spoken": "Wie viele Menschen bei Kannä starben, lässt sich nicht genau sagen."
+ },
+ {
+  "id": "c6s1",
+  "chapter": 6,
+  "text": "Polybios nennt für die Römer etwa 70.000 Tote, Livius rund 48.000.",
+  "spoken": "Polübios nennt für die Römer etwa siebzigtausend Tote, Livius rund achtundvierzigtausend."
+ },
+ {
+  "id": "c6s2",
+  "chapter": 6,
+  "text": "Geschätzt also zwischen etwa 48.000 und 70.000 Toten auf römischer Seite.",
+  "spoken": "Geschätzt also zwischen etwa achtundvierzigtausend und siebzigtausend Toten auf römischer Seite."
+ },
+ {
+  "id": "c6s3",
+  "chapter": 6,
+  "text": "Dazu kommen, je nach Quelle, mehrere Tausend bis etwa 10.000 Gefangene.",
+  "spoken": "Dazu kommen, je nach Quelle, mehrere Tausend bis etwa zehntausend Gefangene."
+ },
+ {
+  "id": "c6s4",
+  "chapter": 6,
+  "text": "Der Unterschied hat auch damit zu tun, wen die Autoren zählen: Polybios nennt etwa 10.000 Gefangene, die nicht in der Schlacht selbst, sondern im Lager gefangen wurden.",
+  "spoken": "Der Unterschied hat auch damit zu tun, wen die Autoren zählen: Polübios nennt etwa zehntausend Gefangene, die nicht in der Schlacht selbst, sondern im Lager gefangen wurden."
+ },
+ {
+  "id": "c6s5",
+  "chapter": 6,
+  "text": "Livius nennt für die Schlacht selbst 3.000 Fußsoldaten und 1.500 Reiter als Gefangene.",
+  "spoken": "Livius nennt für die Schlacht selbst dreitausend Fußsoldaten und tausendfünfhundert Reiter als Gefangene."
+ },
+ {
+  "id": "c6s6",
+  "chapter": 6,
+  "text": "Auf karthagischer Seite nennen die Quellen etwa 5.700 bis 8.000 Tote.",
+  "spoken": "Auf karthagischer Seite nennen die Quellen etwa fünftausendsiebenhundert bis achttausend Tote."
+ },
+ {
+  "id": "c6s7",
+  "chapter": 6,
+  "text": "Hinter jeder dieser Zahlen stehen Menschen – auf beiden Seiten.",
+  "spoken": "Hinter jeder dieser Zahlen stehen Menschen – auf beiden Seiten."
+ },
+ {
+  "id": "c6s8",
+  "chapter": 6,
+  "text": "Cannae gilt als eine der schwersten Niederlagen in der Geschichte Roms.",
+  "spoken": "Kannä gilt als eine der schwersten Niederlagen in der Geschichte Roms."
+ },
+ {
+  "id": "c6s9",
+  "chapter": 6,
+  "text": "Und was macht Hannibal?",
+  "spoken": "Und was macht Hannibal?"
+ },
+ {
+  "id": "c6s10",
+  "chapter": 6,
+  "text": "Livius überliefert eine berühmte Szene:",
+  "spoken": "Livius überliefert eine berühmte Szene:"
+ },
+ {
+  "id": "c6s11",
+  "chapter": 6,
+  "text": "Hannibals Reiterführer Maharbal drängt ihn, sofort auf Rom zu marschieren.",
+  "spoken": "Hannibals Reiterführer Maharbal drängt ihn, sofort auf Rom zu marschieren."
+ },
+ {
+  "id": "c6s12",
+  "chapter": 6,
+  "text": "Als Hannibal zögert, soll Maharbal gesagt haben: „Zu siegen verstehst du, Hannibal – den Sieg zu nutzen, verstehst du nicht.“",
+  "spoken": "Als Hannibal zögert, soll Maharbal gesagt haben: Zu siegen verstehst du, Hannibal – den Sieg zu nutzen, verstehst du nicht."
+ },
+ {
+  "id": "c6s13",
+  "chapter": 6,
+  "text": "Ob der Satz wirklich so gefallen ist, wissen wir nicht. Überliefert ist er bei Livius.",
+  "spoken": "Ob der Satz wirklich so gefallen ist, wissen wir nicht. Überliefert ist er bei Livius."
+ },
+ {
+  "id": "c6s14",
+  "chapter": 6,
+  "text": "Nach Cannae wechseln Verbündete Roms die Seite.",
+  "spoken": "Nach Kannä wechseln Verbündete Roms die Seite."
+ },
+ {
+  "id": "c6s15",
+  "chapter": 6,
+  "text": "Die bedeutende Stadt Capua in Kampanien geht zu Hannibal über.",
+  "spoken": "Die bedeutende Stadt Kapua in Kampanien geht zu Hannibal über."
+ },
+ {
+  "id": "c6s16",
+  "chapter": 6,
+  "text": "Auf der Karte färbt sich damit ein Teil Süditaliens rot – Hannibal gewinnt Verbündete mitten in Italien.",
+  "spoken": "Auf der Karte färbt sich damit ein Teil Süditaliens rot – Hannibal gewinnt Verbündete mitten in Italien."
+ },
+ {
+  "id": "c6s17",
+  "chapter": 6,
+  "text": "Polybios schreibt, die Römer hätten damals die Hoffnung verloren, Italien zu behaupten.",
+  "spoken": "Polübios schreibt, die Römer hätten damals die Hoffnung verloren, Italien zu behaupten."
+ },
+ {
+  "id": "c6s18",
+  "chapter": 6,
+  "text": "Und doch gibt Rom nicht auf – und erholt sich, so Polybios, von dieser Niederlage.",
+  "spoken": "Und doch gibt Rom nicht auf – und erholt sich, so Polübios, von dieser Niederlage."
+ },
+ {
+  "id": "c6s19",
+  "chapter": 6,
+  "text": "Der Krieg dauert noch bis 201 v. Chr. – und am Ende siegt nicht Karthago, sondern Rom.",
+  "spoken": "Der Krieg dauert noch bis zweihundertundeins vor Christus – und am Ende siegt nicht Karthago, sondern Rom."
+ },
+ {
+  "id": "c7s0",
+  "chapter": 7,
+  "text": "Cannae zeigt, wie ein kleineres Heer ein größeres einschließen konnte.",
+  "spoken": "Kannä zeigt, wie ein kleineres Heer ein größeres einschließen konnte."
+ },
+ {
+  "id": "c7s1",
+  "chapter": 7,
+  "text": "Nicht durch mehr Soldaten, sondern durch Bewegung.",
+  "spoken": "Nicht durch mehr Soldaten, sondern durch Bewegung."
+ },
+ {
+  "id": "c7s2",
+  "chapter": 7,
+  "text": "Eine Mitte, die nachgibt. Flanken, die einschwenken. Und eine Reiterei, die den Ring im Rücken schließt.",
+  "spoken": "Eine Mitte, die nachgibt. Flanken, die einschwenken. Und eine Reiterei, die den Ring im Rücken schließt."
+ },
+ {
+  "id": "c7s3",
+  "chapter": 7,
+  "text": "Bei Cannae gab Hannibals Mitte nach – und genau dadurch schloss sich die Zange.",
+  "spoken": "Bei Kannä gab Hannibals Mitte nach – und genau dadurch schloss sich die Zange."
+ },
+ {
+  "id": "c7s4",
+  "chapter": 7,
+  "text": "In der nächsten Folge geht es nach Konstantinopel, ins Jahr 1453.",
+  "spoken": "In der nächsten Folge geht es nach Konstantinopel, ins Jahr vierzehnhundertdreiundfünfzig."
+ },
+ {
+  "id": "c7s5",
+  "chapter": 7,
+  "text": "Eine Stadt hinter mächtigen Mauern – und ein Belagerungsring, der sich schließt.",
+  "spoken": "Eine Stadt hinter mächtigen Mauern – und ein Belagerungsring, der sich schließt."
+ },
+ {
+  "id": "c7s6",
+  "chapter": 7,
+  "text": "Quellen und Literatur zu dieser Folge findet ihr in der Videobeschreibung.",
+  "spoken": "Quellen und Literatur zu dieser Folge findet ihr in der Videobeschreibung."
+ },
+ {
+  "id": "c7s7",
+  "chapter": 7,
+  "text": "Danke fürs Zuschauen.",
+  "spoken": "Danke fürs Zuschauen."
+ }
+]
